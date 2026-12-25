@@ -11,6 +11,7 @@
 </head>
 <body>
 <main id="map" aria-label="3D map of flight paths"></main>
+<section id="flight" hidden aria-live="polite"></section>
 <p id="loading" role="status">Loading the flight paths…</p>
 <aside id="panel">
   <header>
@@ -30,13 +31,16 @@
   <section id="show" aria-label="What to show">
     <label class="arr"><input type="checkbox" id="arrivals" checked> Arrivals</label>
     <label class="dep"><input type="checkbox" id="departures" checked> Departures</label>
-    <label><input type="checkbox" id="moving" checked> Moving planes</label>
+    <label class="real"><input type="checkbox" id="real" checked> Real flights</label>
+    <label><input type="checkbox" id="moving" checked> Direction dots</label>
+    <p id="realnote" role="status"></p>
     <button id="view" type="button">View from above</button>
     <label id="stretch" for="height">Height stretched <output id="times" for="height">6</output>×<input id="height" type="range" min="1" max="12" value="6"></label>
   </section>
   <section id="routes" aria-label="Routes in use"></section>
   <footer>
     <p><b>Solid lines</b> are published routes. <b>Dashed lines</b> are an estimate of where controllers steer planes between them. Heights are published only at some points and estimated in between.</p>
+    <p><b>Real flights</b> are planes seen near RDU in the last three hours, up to 18,000 ft. They are recorded every few minutes, not live. Airline flights show a name; other aircraft stay anonymous. Positions from <a href="https://adsb.lol">adsb.lol</a> (<a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a>), routes from <a href="https://www.adsbdb.com">adsbdb</a>.</p>
     <p id="edition"></p>
     <p>Not for navigation. Map © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</p>
   </footer>

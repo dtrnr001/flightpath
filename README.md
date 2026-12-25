@@ -38,8 +38,20 @@ the background (county lines, towns) and the copied drawing libraries (MapLibre 
 The current wind comes from the National Weather Service station at RDU, fetched by the browser.
 Street tiles are from OpenStreetMap. Not for navigation.
 
+## Real flights
+
+`flights.yml` watches traffic within 40 nautical miles of RDU (up to 18,000 ft) for five minutes, writes
+the last three hours of tracks to `flights.json` on the `flights` branch, and starts itself again. The
+page reads that file, so positions are usually several minutes old. To stop it, disable "Collect real
+flights" in the Actions tab.
+
+Positions come from [adsb.lol](https://adsb.lol) under the ODbL. Only airline-style callsigns are
+published; other aircraft appear without a name, type or code. Clicking an airline flight looks up its
+route at [adsbdb](https://www.adsbdb.com), a volunteer database that can be wrong or out of date.
+
 ## Files
 
 - `tools/fetch-cifp.mjs`, `tools/cifp.mjs`: download and read the FAA file.
 - `tools/build-paths.mjs`: procedures to 3D lines. `tools/geo.mjs`: the geometry.
+- `tools/collect-flights.mjs`, `tools/flights.mjs`: the real flights file.
 - `site/app.js`: map and panel. `site/wind.js`: wind to runway direction.

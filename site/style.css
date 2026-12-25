@@ -1,8 +1,8 @@
-:root{color-scheme:light;--ink:#13242e;--soft:#4d626e;--paper:#fbfbf2;--line:#d5d8cc;--sea:#bfe3ee;--arr:#1a5fb4;--dep:#c4116c}
+:root{color-scheme:light;--ink:#13242e;--soft:#4d626e;--paper:#fbfbf2;--line:#d5d8cc;--arr:#1a5fb4;--dep:#c4116c}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
-body{background:var(--sea);color:var(--ink);font:16px/1.45 Overpass,"Segoe UI",system-ui,sans-serif;overflow:hidden}
-#map{position:absolute;inset:0 0 0 min(350px,46vw);touch-action:none}
+body{background:var(--paper);color:var(--ink);font:16px/1.45 Overpass,"Segoe UI",system-ui,sans-serif;overflow:hidden}
+#map{position:absolute;z-index:0;inset:0 0 0 min(350px,46vw);touch-action:none}
 #map .maplibregl-ctrl{font:12px/1.4 Overpass,sans-serif}
 #loading{position:absolute;left:55%;top:45%;margin:0;font-weight:600}
 #panel{position:absolute;inset:0 auto 0 0;width:min(350px,46vw);background:var(--paper);overflow:auto;padding:20px 20px 12px;border-right:1px solid var(--line)}
@@ -27,7 +27,15 @@ button:hover{border-color:var(--ink)}
 #show input[type=checkbox]{width:20px;height:20px;flex:none;margin:0;accent-color:var(--ink)}
 #show .arr input{accent-color:var(--arr)}#show .dep input{accent-color:var(--dep)}
 #show .arr{color:var(--arr);font-weight:600}#show .dep{color:var(--dep);font-weight:600}
+#show #view{grid-column:1/-1}
+#realnote{grid-column:1/-1;font-size:13px;color:var(--soft)}
 #stretch{grid-column:1/-1}
+#flight[hidden]{display:none}
+#flight{position:absolute;z-index:1;top:12px;right:12px;width:min(300px,calc(100% - 24px));margin:0;padding:14px 16px;background:var(--paper);border:1px solid var(--ink);border-radius:8px;font-size:15px}
+#flight h2{margin:0 40px 2px 0;font-size:19px}
+#flight button{position:absolute;top:2px;right:2px;width:44px;border:0;background:none;font-size:22px;line-height:1}
+#flight .way{font-weight:600;font-size:16px;margin:6px 0}
+#flight .small{font-size:13px;color:var(--soft);margin-top:6px}
 #routes{padding-top:0}
 #routes button{display:flex;justify-content:space-between;gap:10px;width:100%;text-align:left;border:0;border-radius:4px;background:none;padding:9px 8px}
 #routes button b{font-weight:600}#routes button span{color:var(--soft)}
@@ -42,6 +50,7 @@ footer{border-top:1px solid var(--line);margin-top:14px;padding-top:12px;font-si
 a{color:inherit}
 @media(max-width:640px){
   #map{inset:0 0 46% 0}
+  #flight{inset:auto 0 0 0;width:auto;height:46%;z-index:2;border:0;border-top:1px solid var(--ink);border-radius:0;overflow:auto}
   #panel{inset:auto 0 0 0;width:auto;height:46%;border-right:0;border-top:1px solid var(--line);padding:14px 16px}
   h1{font-size:24px}#dial{width:112px}#wind{flex-wrap:nowrap}#loading{left:25%;top:25%}
 }

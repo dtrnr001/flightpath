@@ -5,10 +5,11 @@ const FT = 0.3048;
 const COLOR = { arrival: [26, 95, 180], departure: [196, 17, 108] };
 const INK = [19, 36, 46];
 
-const state = { from: 220, speed: 9, arrivals: true, departures: true, stretch: 6, selected: null, flat: false };
+const state = { flight: null, real: true, from: 220, speed: 9, arrivals: true, departures: true, stretch: 6, selected: null, flat: false };
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-let data, context, map, still = [];
+let data, context, map, still = [], flights = null;
 
+const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
 const get = async url => { const r = await fetch(url); if (!r.ok) throw new Error(`${url}: ${r.status}`); return r.json(); };
 // ---------- which lines are in use ----------
 const flowNow = () => pickFlow(data.flows, state.from, state.speed);
@@ -38,6 +39,9 @@ function buildLayers() {
     getFillColor: d => color(d.p, 0.09), parameters: { depthWriteEnabled: false, cullMode: 'none' },
     updateTriggers: { getPolygon: key, getFillColor: key },
   }));
+  // Flown tracks go under the published lines, except the picked one, which goes on top.
+  const real = flightLayers();
+  if (!state.flight) layers.push(real.flown);
   layers.push(new D.PathLayer({
     id: 'paths', data: paths, getPath: p => p.pts.map(lift), getColor: p => color(p), widthUnits: 'pixels',
     getWidth: p => isSelected(p) ? 5 : p.part === 'approach' ? 3.5 : 2.5, billboard: true, jointRounded: true, capRounded: true,
@@ -51,12 +55,14 @@ function buildLayers() {
     getSize: p => p.rank === 1 ? 16 : 13, getColor: [77, 98, 110], fontFamily: 'Overpass, sans-serif', fontWeight: 600,
     fontSettings: { sdf: true }, outlineWidth: 3, outlineColor: [251, 251, 242, 230], parameters: always,
   }));
+  if (state.flight) layers.push(real.flown);
   // The picked route all the way to or from the runway, estimated parts included.
   if (sel) layers.push(new D.PathLayer({
     id: 'picked', data: data.routes.filter(r => isSelected(r) && r.flow === f.best.id), getPath: r => r.pts.map(lift), getColor: r => [...COLOR[r.kind], 130],
     widthUnits: 'pixels', getWidth: 9, billboard: true, jointRounded: true, capRounded: true, parameters: always, updateTriggers: { getPath: key },
   }));
   const labels = labelsFor(sel);
+  layers.push(real.aircraft);
   layers.push(
     new D.ScatterplotLayer({ id: 'fixes', data: labels.filter(l => l.dot), getPosition: l => lift(l.at), getFillColor: [255, 255, 255], getLineColor: l => COLOR[l.kind], stroked: true, lineWidthUnits: 'pixels', getLineWidth: 2, radiusUnits: 'pixels', getRadius: 4, billboard: true, parameters: always, updateTriggers: { getPosition: key } }),
     new D.TextLayer({
@@ -83,7 +89,85 @@ function labelsFor(sel) {
   });
 }
 
-// ---------- moving planes ----------
+// ---------- real flights ----------
+/** A plane seen from above, nose up. Drawn here because deck.gl can't rely on browsers to load SVG icons. */
+const planeAtlas = (() => {
+  const c = Object.assign(document.createElement('canvas'), { width: 128, height: 128 }), g = c.getContext('2d');
+  g.scale(2, 2);
+  g.fill(new Path2D('M32 3c3 0 5 4 5 9v12l23 14v6l-23-7v13l7 6v5l-12-4-12 4v-5l7-6V37L4 44v-6l23-14V12c0-5 2-9 5-9z'));
+  return c;
+})();
+/** Still in the air when the file was made, rather than landed or out of range. */
+const airborne = t => flights.updated - t.pts.at(-1)[0] < 120;
+const heading = pts => { const a = pts.at(-2) ?? pts.at(-1), b = pts.at(-1); return Math.atan2((b[1] - a[1]) * Math.cos(b[2] * Math.PI / 180), b[2] - a[2]) * 180 / Math.PI; };
+const xyz = p => lift([p[1], p[2], p[3]]);
+function flightLayers() {
+  if (!flights || !state.real) return {};
+  const picked = t => t === state.flight, key = [state.stretch, state.flat, flights.updated, flights.tracks.indexOf(state.flight), !!state.selected].join();
+  const click = { pickable: true, onClick: ({ object }) => { pickFlight(object); return true; } }, always = { depthCompare: 'always', depthWriteEnabled: false };
+  const faint = state.selected ? 30 : state.flight ? 40 : 75;
+  return { flown:
+    new D.PathLayer({ id: 'flown', data: flights.tracks.filter(t => t.pts.length > 1), getPath: t => t.pts.map(xyz), getColor: t => [...INK, picked(t) ? 255 : faint], widthUnits: 'pixels', getWidth: t => picked(t) ? 4 : 1.5, billboard: true, jointRounded: true, capRounded: true, parameters: always, ...click, updateTriggers: { getPath: key, getColor: key, getWidth: key } }),
+    aircraft: new D.IconLayer({ id: 'aircraft', data: flights.tracks.filter(t => airborne(t) || picked(t)), getPosition: t => xyz(t.pts.at(-1)), getAngle: t => -heading(t.pts), billboard: false, sizeUnits: 'pixels', getSize: t => picked(t) ? 52 : 40, getColor: t => [...INK, picked(t) || !state.flight ? 255 : 120],
+      iconAtlas: planeAtlas, iconMapping: { plane: { x: 0, y: 0, width: 128, height: 128, mask: true } }, getIcon: () => 'plane', parameters: always, ...click, updateTriggers: { getPosition: key, getAngle: key, getSize: key, getColor: key } }),
+  };
+}
+const ago = s => { const m = Math.max(0, Math.round((Date.now() / 1000 - s) / 60)); return m < 1 ? 'less than a minute ago' : m < 90 ? `${m} minute${m === 1 ? '' : 's'} ago` : `${Math.round(m / 60)} hours ago`; };
+async function loadFlights() {
+  const note = $('realnote');
+  try {
+    const next = await get('https://raw.githubusercontent.com/dtrnr001/flightpath/flights/flights.json');
+    if (flights?.updated !== next.updated) {
+      // Keep the picked plane picked: the same callsign, or the same starting point, in the new file.
+      const was = state.flight, start = was?.pts[0].join();
+      flights = next;
+      if (was) state.flight = next.tracks.find(t => t.pts[0].join() === start) ?? next.tracks.findLast(t => t.call && t.call === was.call) ?? null;
+      if (was && !state.flight) $('flight').hidden = true;
+      still = buildLayers(); draw();
+    }
+    const n = next.tracks.filter(airborne).length;
+    note.textContent = `${next.tracks.length} flights recorded, ${n} in the air at the last update ${ago(next.updated)}.`;
+  } catch (e) {
+    console.warn('flights:', e.message);
+    note.textContent = flights ? `Flights last updated ${ago(flights.updated)}.` : "Real flights couldn't be loaded.";
+  }
+}
+const cities = new Map();      // callsign -> route, so each is looked up once
+function route(call) {
+  if (!cities.has(call)) cities.set(call, fetch(`https://api.adsbdb.com/v0/callsign/${encodeURIComponent(call)}`)
+    .then(r => r.ok ? r.json() : r.status === 404 ? null : Promise.reject(new Error(r.status)))
+    .then(j => j?.response?.flightroute ?? null).catch(e => { cities.delete(call); throw e; }));
+  return cities.get(call);
+}
+const place = a => `${a.municipality} (${a.iata_code})`;
+async function pickFlight(t) {
+  state.flight = t && t !== state.flight ? t : null;
+  if (state.flight) state.selected = null;
+  update();
+  const box = $('flight'); box.hidden = !state.flight;
+  if (!state.flight) return;
+  const last = t.pts.at(-1), now = airborne(t);
+  let doing = { arrival: now ? 'Arriving at RDU' : 'Landed at RDU', departure: now ? 'Leaving RDU' : 'Left RDU' }[t.kind] ?? 'Near RDU';
+  const title = el('h2', { textContent: t.call ?? 'Private or other aircraft' }), way = el('p', { className: 'way', textContent: t.call ? 'Looking up the route…' : doing });
+  const caveat = el('p', { className: 'small' });
+  const close = el('button', { type: 'button', textContent: '×', onclick: () => pickFlight(null) }); close.setAttribute('aria-label', 'Close');
+  const facts = () => `${t.call ? doing + '. ' : ''}${t.type ? `Aircraft type ${t.type}. ` : ''}Last seen at ${last[3].toLocaleString()} ft, ${ago(last[0])}.`;
+  const detail = el('p', { textContent: facts() });
+  box.replaceChildren(close, title, way, detail, caveat);
+  if (!t.call) return;
+  let r, failed = false;
+  try { r = await route(t.call); } catch { failed = true; }
+  if (state.flight !== t) return;                          // another plane was picked meanwhile
+  if (!r) { way.textContent = failed ? 'Route not found' : 'Route not listed'; caveat.textContent = failed ? "The route lookup didn't answer. Tap the plane again to retry." : 'The volunteer route database has nothing for this flight.'; return; }
+  title.textContent = `${r.airline?.name ?? ''} ${r.callsign_iata ?? t.call}`.trim();
+  way.textContent = `${place(r.origin)} to ${place(r.destination)}`;
+  const id = data.airport.id, fits = t.kind === 'arrival' ? r.destination.iata_code === id : t.kind === 'departure' ? r.origin.iata_code === id : true;
+  // Too far out for the track alone to say, so go by the listed route.
+  if (!t.kind) { doing = r.destination.iata_code === id ? 'On the way to RDU' : r.origin.iata_code === id ? 'Leaving RDU' : 'Passing near RDU'; detail.textContent = facts(); }
+  caveat.textContent = fits ? 'Route from a volunteer database, so it can be wrong.' : `This listed route doesn't match what the plane did here, so it's probably out of date.`;
+}
+
+// ---------- direction dots ----------
 let clock = 0, last = 0;
 const tracks = () => data.routes.filter(r => wanted(r) && strength(r.flow) === 1 && (!state.selected || isSelected(r) || state.selected.part === 'approach'));
 function planes() {
@@ -103,7 +187,7 @@ function draw() {
   const moving = $('moving').checked;
   map.setProps({ layers: [...still, moving && new D.ScatterplotLayer({
     id: 'planes', data: planes(), getPosition: d => lift(d.at), getFillColor: d => COLOR[d.kind], getLineColor: [255, 255, 255], stroked: true,
-    lineWidthUnits: 'pixels', getLineWidth: 1.5, radiusUnits: 'pixels', getRadius: 5.5, billboard: true, parameters: { depthCompare: 'always' },
+    lineWidthUnits: 'pixels', getLineWidth: 1, radiusUnits: 'pixels', getRadius: 3.5, billboard: true, parameters: { depthCompare: 'always' },
   })] });
 }
 function tick(now) {
@@ -129,7 +213,6 @@ function renderText() {
   $('dial').setAttribute('aria-valuenow', state.from);
   $('dial').setAttribute('aria-valuetext', `${state.from} degrees, ${compass(state.from)}`);
 }
-const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
 function renderRoutes() {
   const f = flowNow(), box = $('routes'), focused = document.activeElement?.dataset?.key;
   box.replaceChildren(...[['arrival', 'Arrival routes'], ['departure', 'Departure routes']].filter(([k]) => wanted({ kind: k })).map(([kind, title]) => {
@@ -162,6 +245,7 @@ function update() {
   still = buildLayers(); draw();
 }
 function select(p) {
+  if (p) { state.flight = null; $('flight').hidden = true; }
   state.selected = p && !isSelected(p) ? { proc: p.proc, kind: p.kind, part: p.part } : null;
   update();
 }
@@ -211,20 +295,17 @@ function setUpDial() {
 // ---------- start ----------
 /** The map underneath. MapLibre handles all the panning, pinching and turning; deck.gl only draws on top. */
 function baseMap(view) {
-  const lines = (type, coordinates) => ({ type: 'geojson', data: { type: 'Feature', properties: {}, geometry: { type, coordinates } } });
   const base = new maplibregl.Map({
     container: 'map', ...view, minZoom: 6, maxZoom: 15, maxPitch: 75, pixelRatio: Math.min(devicePixelRatio, 2),
     attributionControl: { compact: true }, renderWorldCopies: false,
     style: {
       version: 8,
       sources: {
-        land: lines('MultiPolygon', context.land.map(ring => [ring])),
-        counties: lines('MultiLineString', context.counties),
+        counties: { type: 'geojson', data: { type: 'Feature', properties: {}, geometry: { type: 'MultiLineString', coordinates: context.counties } } },
         streets: { type: 'raster', tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'], tileSize: 256, maxzoom: 17, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' },
       },
       layers: [
-        { id: 'sea', type: 'background', paint: { 'background-color': '#bfe3ee' } },
-        { id: 'land', type: 'fill', source: 'land', paint: { 'fill-color': '#fbfbf2' } },
+        { id: 'paper', type: 'background', paint: { 'background-color': '#fbfbf2' } },
         { id: 'streets', type: 'raster', source: 'streets', paint: { 'raster-opacity': 0.5, 'raster-saturation': -0.75 } },
         { id: 'counties', type: 'line', source: 'counties', paint: { 'line-color': '#a8551b', 'line-opacity': 0.3 } },
       ],
@@ -240,8 +321,8 @@ function start() {
   const base = baseMap(view(false));
   map = new D.MapboxOverlay({
     pickingRadius: touch ? 16 : 8, useDevicePixels: Math.min(devicePixelRatio, 2),
-    getTooltip: ({ object }) => object?.proc && { text: `${object.proc.replace('_RNP Z', ' curved')}\n${object.part === 'link' ? 'Estimated link, steered by controllers' : object.part === 'approach' ? 'Final approach' : object.kind === 'arrival' ? `Arrival from the ${object.from}` : `Departure to the ${object.to}`}`, style: { font: '600 14px/1.4 Overpass, sans-serif', background: '#13242e', color: '#fff', borderRadius: '4px' } },
-    onClick: ({ object }) => { if (!object && state.selected) select(null); },
+    getTooltip: ({ object }) => object?.pts && !object.proc ? { text: object.call ?? 'Private or other aircraft', style: { font: '600 14px/1.4 Overpass, sans-serif', background: '#13242e', color: '#fff', borderRadius: '4px' } } : object?.proc && { text: `${object.proc.replace('_RNP Z', ' curved')}\n${object.part === 'link' ? 'Estimated link, steered by controllers' : object.part === 'approach' ? 'Final approach' : object.kind === 'arrival' ? `Arrival from the ${object.from}` : `Departure to the ${object.to}`}`, style: { font: '600 14px/1.4 Overpass, sans-serif', background: '#13242e', color: '#fff', borderRadius: '4px' } },
+    onClick: ({ object }) => { if (object) return; if (state.flight) pickFlight(null); if (state.selected) select(null); },
     onError: e => console.error(e),
     layers: [],
   });
@@ -257,12 +338,16 @@ function start() {
     state.flat = !state.flat; $('view').textContent = state.flat ? 'View in 3D' : 'View from above';
     base.easeTo({ ...view(state.flat), duration: calm ? 0 : 800 }); update();
   };
+  $('real').onchange = e => { state.real = e.target.checked; if (!state.real) pickFlight(null); else update(); };
   $('moving').checked = !calm;
   $('moving').onchange = () => { draw(); requestAnimationFrame(tick); };
   setWind(state.from, state.speed, 'Example wind');
   $('loading').remove();
   requestAnimationFrame(tick);
   currentWind(false);
+  loadFlights();
+  setInterval(() => { if (!document.hidden) loadFlights(); }, 120e3);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) loadFlights(); });
 }
 
 try {
