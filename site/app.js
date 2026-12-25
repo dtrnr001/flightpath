@@ -28,16 +28,6 @@ function buildLayers() {
   const key = [f.best.id, f.decisive, state.arrivals, state.departures, state.stretch, state.flat, sel?.proc, sel?.kind].join();
   const always = { depthCompare: 'always', depthWriteEnabled: false };
   const layers = [
-    new D.SolidPolygonLayer({ id: 'land', data: context.land, getPolygon: d => d, getFillColor: [251, 251, 242], parameters: always }),
-    new D.TileLayer({
-      id: 'streets', data: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png', tileSize: 256, maxZoom: 17, maxRequests: 6, opacity: 0.5,
-      onTileError: () => {},   // the county outlines underneath are enough without it
-      renderSubLayers: p => {
-        const { west, south, east, north } = p.tile.bbox;
-        return new D.BitmapLayer(p, { data: null, image: p.data, bounds: [west, south, east, north], desaturate: 0.75, parameters: always });
-      },
-    }),
-    new D.PathLayer({ id: 'counties', data: context.counties, getPath: d => d, getColor: [168, 85, 27, 80], widthUnits: 'pixels', getWidth: 1, parameters: always }),
     new D.PathLayer({ id: 'runways', data: data.runways, getPath: r => r.ends.map(e => [e.lon, e.lat]), getColor: INK, getWidth: r => r.widthFt * FT, widthMinPixels: 3, capRounded: false, parameters: always }),
     new D.PathLayer({ id: 'shadows', visible: !state.flat, data: paths, getPath: p => p.pts.map(q => [q[0], q[1]]), getColor: p => [...INK, alpha(p) * 0.16], widthUnits: 'pixels', getWidth: 3, parameters: always, updateTriggers: { getColor: key } }),
   ];
@@ -53,6 +43,7 @@ function buildLayers() {
     getWidth: p => isSelected(p) ? 5 : p.part === 'approach' ? 3.5 : 2.5, billboard: true, jointRounded: true, capRounded: true,
     getDashArray: p => p.est ? [5, 4] : [0, 0], extensions: [new D.PathStyleExtension({ highPrecisionDash: true })],
     pickable: true, onClick: ({ object }) => { select(object); return true; },
+    parameters: always,      // lines that cross or overlap flicker if they compete on depth
     updateTriggers: { getPath: key, getColor: key, getWidth: key },
   }));
   layers.push(new D.TextLayer({
@@ -63,7 +54,7 @@ function buildLayers() {
   // The picked route all the way to or from the runway, estimated parts included.
   if (sel) layers.push(new D.PathLayer({
     id: 'picked', data: data.routes.filter(r => isSelected(r) && r.flow === f.best.id), getPath: r => r.pts.map(lift), getColor: r => [...COLOR[r.kind], 130],
-    widthUnits: 'pixels', getWidth: 9, billboard: true, jointRounded: true, capRounded: true, updateTriggers: { getPath: key },
+    widthUnits: 'pixels', getWidth: 9, billboard: true, jointRounded: true, capRounded: true, parameters: always, updateTriggers: { getPath: key },
   }));
   const labels = labelsFor(sel);
   layers.push(
@@ -218,17 +209,44 @@ function setUpDial() {
 }
 
 // ---------- start ----------
+/** The map underneath. MapLibre handles all the panning, pinching and turning; deck.gl only draws on top. */
+function baseMap(view) {
+  const lines = (type, coordinates) => ({ type: 'geojson', data: { type: 'Feature', properties: {}, geometry: { type, coordinates } } });
+  const base = new maplibregl.Map({
+    container: 'map', ...view, minZoom: 6, maxZoom: 15, maxPitch: 75, pixelRatio: Math.min(devicePixelRatio, 2),
+    attributionControl: { compact: true }, renderWorldCopies: false,
+    style: {
+      version: 8,
+      sources: {
+        land: lines('MultiPolygon', context.land.map(ring => [ring])),
+        counties: lines('MultiLineString', context.counties),
+        streets: { type: 'raster', tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'], tileSize: 256, maxzoom: 17, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' },
+      },
+      layers: [
+        { id: 'sea', type: 'background', paint: { 'background-color': '#bfe3ee' } },
+        { id: 'land', type: 'fill', source: 'land', paint: { 'fill-color': '#fbfbf2' } },
+        { id: 'streets', type: 'raster', source: 'streets', paint: { 'raster-opacity': 0.5, 'raster-saturation': -0.75 } },
+        { id: 'counties', type: 'line', source: 'counties', paint: { 'line-color': '#a8551b', 'line-opacity': 0.3 } },
+      ],
+    },
+  });
+  base.on('error', e => console.warn('map:', e.error?.message));   // a missing street tile is not a failure
+  return base;
+}
+
 function start() {
-  const narrow = innerWidth <= 640;
-  const view = flat => ({ longitude: data.airport.lon, latitude: data.airport.lat, zoom: narrow ? 8.3 : 9.2, pitch: flat ? 0 : 62, bearing: flat ? 0 : -20, minZoom: 6, maxZoom: 15, maxPitch: 82 });
-  map = new D.Deck({
-    parent: $('map'), views: new D.MapView({ repeat: false }), initialViewState: view(false), controller: { touchRotate: true, inertia: true }, pickingRadius: 8,
-    getCursor: ({ isDragging, isHovering }) => isDragging ? 'grabbing' : isHovering ? 'pointer' : 'grab',
+  const narrow = innerWidth <= 640, touch = matchMedia('(pointer: coarse)').matches;
+  const view = flat => ({ center: [data.airport.lon, data.airport.lat], zoom: narrow ? 8.3 : 9.2, pitch: flat ? 0 : 62, bearing: flat ? 0 : -20 });
+  const base = baseMap(view(false));
+  map = new D.MapboxOverlay({
+    pickingRadius: touch ? 16 : 8, useDevicePixels: Math.min(devicePixelRatio, 2),
     getTooltip: ({ object }) => object?.proc && { text: `${object.proc.replace('_RNP Z', ' curved')}\n${object.part === 'link' ? 'Estimated link, steered by controllers' : object.part === 'approach' ? 'Final approach' : object.kind === 'arrival' ? `Arrival from the ${object.from}` : `Departure to the ${object.to}`}`, style: { font: '600 14px/1.4 Overpass, sans-serif', background: '#13242e', color: '#fff', borderRadius: '4px' } },
     onClick: ({ object }) => { if (!object && state.selected) select(null); },
-    onViewStateChange: ({ viewState }) => { const z = viewState.zoom > 9.4; if (z !== !!state.zoomedIn) { state.zoomedIn = z; still = buildLayers(); draw(); } },
     onError: e => console.error(e),
+    layers: [],
   });
+  base.addControl(map);
+  base.on('zoomend', () => { const near = base.getZoom() > 9.4; if (near !== !!state.zoomedIn) { state.zoomedIn = near; still = buildLayers(); draw(); } });
   setUpDial();
   $('edition').textContent = `Routes from the FAA edition dated ${new Date(data.cycle + 'T12:00').toLocaleDateString([], { dateStyle: 'long' })}.`;
   $('speed').oninput = e => byHand(state.from, +e.target.value);
@@ -237,7 +255,7 @@ function start() {
   $('height').oninput = e => { state.stretch = +e.target.value; $('times').textContent = state.stretch; update(); };
   $('view').onclick = () => {
     state.flat = !state.flat; $('view').textContent = state.flat ? 'View in 3D' : 'View from above';
-    map.setProps({ initialViewState: { ...view(state.flat), transitionDuration: calm ? 0 : 800 } }); update();
+    base.easeTo({ ...view(state.flat), duration: calm ? 0 : 800 }); update();
   };
   $('moving').checked = !calm;
   $('moving').onchange = () => { draw(); requestAnimationFrame(tick); };

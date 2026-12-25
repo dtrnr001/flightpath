@@ -30,4 +30,7 @@ const places = [
 fs.writeFileSync('site/data/context.json', JSON.stringify({ land, counties: lines(topo.objects.counties), places }));
 fs.copyFileSync('node_modules/deck.gl/dist.min.js', 'site/vendor/deck.gl-9.4.2.min.js');
 fs.copyFileSync('node_modules/deck.gl/LICENSE', 'site/vendor/deck.gl-LICENSE.txt');
+fs.copyFileSync('node_modules/maplibre-gl/dist/maplibre-gl.js', 'site/vendor/maplibre-gl-5.24.1.js');
+fs.copyFileSync('node_modules/maplibre-gl/dist/maplibre-gl.css', 'site/vendor/maplibre-gl-5.24.1.css');
+fs.copyFileSync('node_modules/maplibre-gl/LICENSE.txt', 'site/vendor/maplibre-gl-LICENSE.txt');
 console.log((fs.statSync('site/data/context.json').size / 1024).toFixed(0), 'KB');

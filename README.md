@@ -23,7 +23,7 @@ It is a static site in `site/`, with no build step to view it:
 Routes come straight from the FAA's coded procedures (CIFP), which get a new edition every 28 days.
 `tools/data/krdu-cifp.txt` holds just RDU's lines, and the page shows the edition date it was built
 from. Runway sizes and positions come from the npm package `@squawk/airport-data`. `tools/build-context.mjs` rebuilds
-the background (county lines, towns) and the copied deck.gl library, and is rarely needed.
+the background (county lines, towns) and the copied drawing libraries (MapLibre for the map and its movement, deck.gl for the paths), and is rarely needed.
 
 ## What is published and what is estimated
 

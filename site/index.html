@@ -6,6 +6,7 @@
 <title>RDU flight paths</title>
 <meta name="claude:search" content="An interactive 3D map of the published arrival and departure routes at Raleigh-Durham International Airport. Turn a wind dial and the active runways and paths flip direction. Paths are blue and magenta lines at height over a pale map, like an aeronautical chart. Also known as an approach and departure visualizer.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="vendor/maplibre-gl-5.24.1.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -40,6 +41,7 @@
     <p>Not for navigation. Map © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</p>
   </footer>
 </aside>
+<script src="vendor/maplibre-gl-5.24.1.js"></script>
 <script src="vendor/deck.gl-9.4.2.min.js"></script>
 <script src="app.js" type="module"></script>
 </body>
