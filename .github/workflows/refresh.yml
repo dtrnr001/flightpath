@@ -1,0 +1,36 @@
+name: Refresh FAA routes
+# The FAA publishes a new edition every 28 days, on a Thursday. This checks every Thursday and
+# Friday, and commits only when the edition has changed. If the new routes fail the tests, nothing
+# is committed and the map keeps the previous edition.
+on:
+  schedule:
+    - cron: "17 11 * * 4,5"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - run: npm run fetch
+      - run: npm run build
+      - run: npm test
+      - name: Commit and deploy if the edition changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add tools/data site/data
+          if git diff --cached --quiet; then echo "no new edition"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update RDU routes to the FAA edition of $(head -1 tools/data/krdu-cifp.txt | grep -oE '[0-9-]{10}')"
+          git push
+          # A push made with this token doesn't start other workflows, so start the deploy here.
+          gh workflow run deploy.yml --ref main

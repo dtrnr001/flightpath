@@ -3,6 +3,8 @@
 An interactive 3D map of the published arrival and departure routes at Raleigh-Durham (RDU).
 Turn the wind dial and the active runways and paths flip, because planes land and take off into the wind.
 
+Live at https://dtrnr001.github.io/flightpath/
+
 ## Run it
 
 It is a static site in `site/`, with no build step to view it:
@@ -10,6 +12,8 @@ It is a static site in `site/`, with no build step to view it:
     python3 -m http.server 8080 --directory site
 
 ## Update the routes
+
+`refresh.yml` does this on its own when the FAA publishes a new edition. By hand:
 
     npm install --ignore-scripts
     npm run fetch      # downloads the FAA edition in effect today (needs unzip)
