@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RDU flight paths</title>
+<meta name="claude:search" content="An interactive 3D map of the published arrival and departure routes at Raleigh-Durham International Airport. Turn a wind dial and the active runways and paths flip direction. Paths are blue and magenta lines at height over a pale map, like an aeronautical chart. Also known as an approach and departure visualizer.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="map" aria-label="3D map of flight paths"></main>
+<p id="loading" role="status">Loading the flight paths…</p>
+<aside id="panel">
+  <header>
+    <h1>RDU flight paths</h1>
+    <p id="answer" aria-live="polite"></p>
+  </header>
+  <section id="wind" aria-label="Wind">
+    <svg id="dial" viewBox="-100 -100 200 200" role="slider" tabindex="0" aria-label="Direction the wind blows from" aria-valuemin="0" aria-valuemax="359"></svg>
+    <div>
+      <p id="reading"></p>
+      <label for="speed">Wind speed</label>
+      <input id="speed" type="range" min="0" max="40" value="9">
+      <button id="live" type="button">Use current wind</button>
+      <p id="source" role="status"></p>
+    </div>
+  </section>
+  <section id="show" aria-label="What to show">
+    <label class="arr"><input type="checkbox" id="arrivals" checked> Arrivals</label>
+    <label class="dep"><input type="checkbox" id="departures" checked> Departures</label>
+    <label><input type="checkbox" id="moving" checked> Moving planes</label>
+    <button id="view" type="button">View from above</button>
+    <label id="stretch" for="height">Height stretched <output id="times" for="height">6</output>×<input id="height" type="range" min="1" max="12" value="6"></label>
+  </section>
+  <section id="routes" aria-label="Routes in use"></section>
+  <footer>
+    <p><b>Solid lines</b> are published routes. <b>Dashed lines</b> are an estimate of where controllers steer planes between them. Heights are published only at some points and estimated in between.</p>
+    <p id="edition"></p>
+    <p>Not for navigation. Map © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</p>
+  </footer>
+</aside>
+<script src="vendor/deck.gl-9.4.2.min.js"></script>
+<script src="app.js" type="module"></script>
+</body>
+</html>

@@ -1,1 +1,39 @@
 # flightpath
+
+An interactive 3D map of the published arrival and departure routes at Raleigh-Durham (RDU).
+Turn the wind dial and the active runways and paths flip, because planes land and take off into the wind.
+
+## Run it
+
+It is a static site in `site/`, with no build step to view it:
+
+    python3 -m http.server 8080 --directory site
+
+## Update the routes
+
+    npm install --ignore-scripts
+    npm run build      # writes site/data/krdu.json
+    npm test
+
+Routes come from the FAA's coded procedures (CIFP), read through the npm package
+`@squawk/procedure-data`. The FAA publishes a new edition every 28 days and the package can lag
+behind it; the page shows the edition date it was built from. `tools/build-context.mjs` rebuilds
+the background (county lines, towns) and the copied deck.gl library, and is rarely needed.
+
+## What is published and what is estimated
+
+- **Published:** where the solid lines go, and altitude limits at some points.
+- **Estimated:** heights between those limits (a 3 degree descent on arrival, a typical airliner
+  climb on departure), and the dashed links, where controllers normally steer planes.
+- **Direction:** the likely runways follow from the wind alone. Under 5 knots along the runway the
+  map says the wind doesn't settle it.
+- **Left out:** two older arrivals not tied to a runway direction (BRADE6, BUZZY1), two departures
+  with no set track (PACK9, RDU1), missed approaches, and the short runway 14/32.
+
+The current wind comes from the National Weather Service station at RDU, fetched by the browser.
+Street tiles are from OpenStreetMap. Not for navigation.
+
+## Files
+
+- `tools/build-paths.mjs`: procedures to 3D lines. `tools/geo.mjs`: the geometry.
+- `site/app.js`: map and panel. `site/wind.js`: wind to runway direction.
