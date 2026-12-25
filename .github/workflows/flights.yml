@@ -1,0 +1,46 @@
+name: Collect real flights
+# Watches traffic near RDU for five minutes, saves the tracks to the "flights" branch, then starts
+# itself again. The page reads the file from that branch, so nothing is redeployed. The branch only
+# ever holds the newest file. If a run fails the chain stops, and the schedule starts it again.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/30 * * * *"
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: flights
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      # Working notes between runs (they include aircraft codes, so they aren't put on the branch).
+      - uses: actions/cache/restore@v6
+        with:
+          path: state.json
+          key: flights-${{ github.run_id }}
+          restore-keys: flights-
+      - run: mkdir -p out && node tools/collect-flights.mjs state.json out/flights.json 5
+      - uses: actions/cache/save@v6
+        with:
+          path: state.json
+          key: flights-${{ github.run_id }}
+      - name: Publish and start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd out
+          git init -q -b flights
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add flights.json
+          git commit -q -m "Flights near RDU, $(date -u +%FT%H:%MZ)"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" flights
+          gh workflow run flights.yml --repo "$GITHUB_REPOSITORY" --ref main
