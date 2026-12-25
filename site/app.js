@@ -161,10 +161,14 @@ async function pickFlight(t) {
   if (!r) { way.textContent = failed ? 'Route not found' : 'Route not listed'; caveat.textContent = failed ? "The route lookup didn't answer. Tap the plane again to retry." : 'The volunteer route database has nothing for this flight.'; return; }
   title.textContent = `${r.airline?.name ?? ''} ${r.callsign_iata ?? t.call}`.trim();
   way.textContent = `${place(r.origin)} to ${place(r.destination)}`;
-  const id = data.airport.id, fits = t.kind === 'arrival' ? r.destination.iata_code === id : t.kind === 'departure' ? r.origin.iata_code === id : true;
+  const id = data.airport.id, to = r.destination.iata_code === id, from = r.origin.iata_code === id;
+  // An airliner this low is using RDU, so a route that doesn't mention RDU must be an old one.
+  const low = Math.min(...t.pts.map(p => p[3])) < 8000;
+  const fits = t.kind === 'arrival' ? to : t.kind === 'departure' ? from : to || from || !low;
   // Too far out for the track alone to say, so go by the listed route.
-  if (!t.kind) { doing = r.destination.iata_code === id ? 'On the way to RDU' : r.origin.iata_code === id ? 'Leaving RDU' : 'Passing near RDU'; detail.textContent = facts(); }
-  caveat.textContent = fits ? 'Route from a volunteer database, so it can be wrong.' : `This listed route doesn't match what the plane did here, so it's probably out of date.`;
+  if (!t.kind) { doing = to ? 'On the way to RDU' : from ? 'Leaving RDU' : low ? 'Near RDU' : 'Passing near RDU'; detail.textContent = facts(); }
+  caveat.textContent = fits ? 'Route from a volunteer database, so it can be wrong.' : `This listed route doesn't fit where the plane flew, so it's probably out of date.`;
+  if (!fits) way.textContent = `Listed as ${way.textContent}`;
 }
 
 // ---------- direction dots ----------
