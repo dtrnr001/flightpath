@@ -7,6 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { parse } from './cifp.mjs';
 import { arcTo, bearing, dist, move, norm360, projection, turnTowards, unit } from './geo.mjs';
 
 const DESCENT = 318;                 // ft per nm on a 3 degree descent
@@ -269,13 +270,12 @@ export function build({ airport, procedures, cycle }) {
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const icao = process.argv[2] ?? 'KRDU';
-  const { usBundledProcedures } = await import('@squawk/procedure-data');
+  const lines = fs.readFileSync(`tools/data/${icao.toLowerCase()}-cifp.txt`, 'utf8').split('\n');
   const { usBundledAirports } = await import('@squawk/airport-data');
   const airport = usBundledAirports.records.find(a => a.icao === icao);
   if (!airport) throw new Error(`No airport ${icao}`);
   const result = build({
-    airport, cycle: usBundledProcedures.properties.cifpCycleDate,
-    procedures: usBundledProcedures.records.filter(p => p.airports.includes(icao)),
+    airport, cycle: lines[0].match(/\d{4}-\d\d-\d\d/)[0], procedures: parse(lines, icao),
   });
   const out = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'site', 'data', `${icao.toLowerCase()}.json`);
   fs.writeFileSync(out, JSON.stringify(result));

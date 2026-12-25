@@ -1,16 +1,26 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { usBundledProcedures } from '@squawk/procedure-data';
+import fs from 'node:fs';
 import { usBundledAirports } from '@squawk/airport-data';
+import { parse } from './cifp.mjs';
 import { build, limits } from './build-paths.mjs';
 import { arcTo, dist, projection } from './geo.mjs';
 
 const airport = usBundledAirports.records.find(a => a.icao === 'KRDU');
-const procedures = usBundledProcedures.records.filter(p => p.airports.includes('KRDU'));
+const procedures = parse(fs.readFileSync(new URL('data/krdu-cifp.txt', import.meta.url), 'utf8').split('\n'), 'KRDU');
 const data = build({ airport, procedures, cycle: 'test' });
 const { toXY } = projection(airport.lat, airport.lon);
 const xy = ([lon, lat]) => toXY({ lat, lon });
 const legs = procedures.flatMap(p => [...p.commonRoutes, ...p.transitions].flatMap(r => r.legs));
+
+test('a procedure reads as published', () => {
+  const ils = procedures.find(p => p.name === 'ILS RWY 05L'), [, faf, runway] = ils.commonRoutes[0].legs;
+  assert.equal(faf.fixIdentifier, 'WEPAS');
+  assert.equal(faf.altitudeConstraint.primaryFt, 2200);
+  assert.equal(runway.fixIdentifier, 'RW05L');
+  assert.ok(Math.abs(runway.lat - 35.87445) < 1e-4 && Math.abs(runway.lon + 78.80196) < 1e-4);
+  assert.equal(ils.commonRoutes[0].legs.length, 3, 'the missed approach is left out');
+});
 
 test('both landing directions are found', () => {
   assert.deepEqual([...data.flows['05'].runways].sort(), ['05L', '05R']);

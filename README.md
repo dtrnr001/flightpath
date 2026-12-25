@@ -12,12 +12,13 @@ It is a static site in `site/`, with no build step to view it:
 ## Update the routes
 
     npm install --ignore-scripts
+    npm run fetch      # downloads the FAA edition in effect today (needs unzip)
     npm run build      # writes site/data/krdu.json
     npm test
 
-Routes come from the FAA's coded procedures (CIFP), read through the npm package
-`@squawk/procedure-data`. The FAA publishes a new edition every 28 days and the package can lag
-behind it; the page shows the edition date it was built from. `tools/build-context.mjs` rebuilds
+Routes come straight from the FAA's coded procedures (CIFP), which get a new edition every 28 days.
+`tools/data/krdu-cifp.txt` holds just RDU's lines, and the page shows the edition date it was built
+from. Runway sizes and positions come from the npm package `@squawk/airport-data`. `tools/build-context.mjs` rebuilds
 the background (county lines, towns) and the copied deck.gl library, and is rarely needed.
 
 ## What is published and what is estimated
@@ -35,5 +36,6 @@ Street tiles are from OpenStreetMap. Not for navigation.
 
 ## Files
 
+- `tools/fetch-cifp.mjs`, `tools/cifp.mjs`: download and read the FAA file.
 - `tools/build-paths.mjs`: procedures to 3D lines. `tools/geo.mjs`: the geometry.
 - `site/app.js`: map and panel. `site/wind.js`: wind to runway direction.

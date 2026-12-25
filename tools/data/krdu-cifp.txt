@@ -1,0 +1,631 @@
+# FAA CIFP 2026-12-24
+SUSAP KRDUK7ARDU     0     100YHN35523950W078471490W009000435         1800018000C    MNAR    RALEIGH-DURHAM INTL           008041705
+SUSAP KRDUK7CAGOLE K70    W     N35453549W078265293                       W0095     NAR           AGOLE                    008052304
+SUSAP KRDUK7CAGUYA K60    W     N37023568W077190556                       W0103     NAR           AGUYA                    008062008
+SUSAP KRDUK7CAMORT K70    C     N35505332W078490366                       W0093     NAR           AMORT                    008072403
+SUSAP KRDUK7CAPUCU K70    C     N35563291W078420395                       W0094     NAR           APUCU                    008082403
+SUSAP KRDUK7CBEGVE K70    R     N35532735W078455347                       W0093     NAR           BEGVE                    008092201
+SUSAP KRDUK7CBEICH K70    C     N35414746W079001520                       W0092     NAR           BEICH                    008102605
+SUSAP KRDUK7CBLNKR K70    W     N36032322W078501560                       W0093     NAR           BLNKR                    008112304
+SUSAP KRDUK7CBLOGS K70    W     N35392547W078150543                       W0096     NAR           BLOGS                    008122304
+SUSAP KRDUK7CBODLY K70    C     N35572872W078415521                       W0094     NAR           BODLY                    008132403
+SUSAP KRDUK7CBOGPE K60    W     N37154164W076294292                       W0108     NAR           BOGPE                    008142008
+SUSAP KRDUK7CBOULE K70    C     N35443173W078575367                       W0092     NAR           BOULE                    008152403
+SUSAP KRDUK7CBUTTS K70    W     N36112372W078401270                       W0094     NAR           BUTTS                    008162201
+SUSAP KRDUK7CBUZZY K70    C     N35301914W079230868                       W0089     NAR           BUZZY                    008172304
+SUSAP KRDUK7CCABED K70    W     N35433718W078240254                       W0095     NAR           CABED                    008182304
+SUSAP KRDUK7CCAKEY K70    W     N35472738W078543434                       W0092     NAR           CAKEY                    008192201
+SUSAP KRDUK7CCATAR K70    W     N35500745W079180065                       W0090     NAR           CATAR                    008202304
+SUSAP KRDUK7CCATTZ K70    W     N35465504W078532374                       W0092     NAR           CATTZ                    008212201
+SUSAP KRDUK7CCEBET K60    W     N36585034W076555434                       W0105     NAR           CEBET                    008222008
+SUSAP KRDUK7CCFVLP K70    A     N35461580W078502948                       W0093     NAR           CFVLP(CNF)               008232605
+SUSAP KRDUK7CCFVVL K70    A     N35501794W078550889                       W0092     NAR           CFVVL(CNF)               008242201
+SUSAP KRDUK7CCFVVM K70    A     N35461498W078502585                       W0093     NAR           CFVVM(CNF)               008252605
+SUSAP KRDUK7CCFVVN K70    A     N35544204W078394862                       W0094     NAR           CFVVN(CNF)               008262403
+SUSAP KRDUK7CCFVVP K70    A     N35591528W078440544                       W0094     NAR           CFVVP(CNF)               008272605
+SUSAP KRDUK7CCHIRM K70    W     N35483398W078431162                       W0093     NAR           CHIRM                    008282201
+SUSAP KRDUK7CCHKLZ K70    W     N34204825W077545896                       W0096     NAR           CHKLZ                    008292304
+SUSAP KRDUK7CCHWDR K70    C     N35421840W079003735                       W0092     NAR           CHWDR                    008302605
+SUSAP KRDUK7CCONCA K70    W     N35362271W078443664                       W0093     NAR           CONCA                    008312304
+SUSAP KRDUK7CDABKE K70    C     N36012771W078365869                       W0094     NAR           DABKE                    008322201
+SUSAP KRDUK7CDAWTS K70    W     N34590927W078523060                       W0092     NAR           DAWTS                    008332605
+SUSAP KRDUK7CDEFER K70    W     N35453418W078465680                       W0093     NAR           DEFER                    008342304
+SUSAP KRDUK7CDEMVE K70    W     N36313128W077420330                       W0100     NAR           DEMVE                    008352102
+SUSAP KRDUK7CDINTS K70    C     N36003224W078370723                       W0094     NAR           DINTS                    008362201
+SUSAP KRDUK7CDMSTR K70    W     N35210721W079272967                       W0089     NAR           DMSTR                    008372605
+SUSAP KRDUK7CDOCAT K70    C     N35585041W078391353                       W0094     NAR           DOCAT                    008382304
+SUSAP KRDUK7CDOYAS K60    W     N36472501W077132583                       W0103     NAR           DOYAS                    008392008
+SUSAP KRDUK7CDUWON K70    C     N36024504W078342227                       W0095     NAR           DUWON                    008402605
+SUSAP KRDUK7CEAGER K70    W     N35305313W078422377                       W0093     NAR           EAGER                    008412304
+SUSAP KRDUK7CEPOCH K70    W     N36042346W079215568                       W0090     NAR           EPOCH                    008422304
+SUSAP KRDUK7CESELL K70    W     N36072870W078253681                       W0096     NAR           ESELL                    008432605
+SUSAP KRDUK7CETBUY K70    W     N35064843W079292522                       W0088     NAR           ETBUY                    008442403
+SUSAP KRDUK7CEVIGY K70    C     N35373720W078554740                       W0092     NAR           EVIGY                    008452304
+SUSAP KRDUK7CFAVKO K70    W     N36260127W078564009                       W0093     NAR           FAVKO                    008462304
+SUSAP KRDUK7CFEEBZ K70    W     N35450915W077465436                       W0099     NAR           FEEBZ                    008472605
+SUSAP KRDUK7CFITON K70    W     N35264459W078534776                       W0092     NAR           FITON                    008482403
+SUSAP KRDUK7CFOCAL K70    W     N36015698W079150031                       W0091     NAR           FOCAL                    008492605
+SUSAP KRDUK7CFRETO K70    W     N35532907W078524061                       W0093     NAR           FRETO                    008502605
+SUSAP KRDUK7CFRIKY K60    W     N37142648W079542105                       W0088     NAR           FRIKY                    008512401
+SUSAP KRDUK7CGABLR K70    W     N35581412W078493951                       W0093     NAR           GABLR                    008522304
+SUSAP KRDUK7CGAZER K70    W     N36181308W078485038                       W0094     NAR           GAZER                    008532605
+SUSAP KRDUK7CGLEYS K70    W     N35580361W078495611                       W0093     NAR           GLEYS                    008542304
+SUSAP KRDUK7CGOLLI K60    W     N36375061W077113031                       W0103     NAR           GOLLI                    008552008
+SUSAP KRDUK7CHARSH K70    W     N36164866W078470460                       W0094     NAR           HARSH                    008562605
+SUSAP KRDUK7CHEAVE K70    W     N35550541W078533578                       W0093     NAR           HEAVE                    008572605
+SUSAP KRDUK7CHOGIL K70    W     N34571940W079311393                       W0088     NAR           HOGIL                    008582605
+SUSAP KRDUK7CHOOKZ K70    W     N35164919W078552709                       W0092     NAR           HOOKZ                    008592605
+SUSAP KRDUK7CHURIC K70    W     N35561769W078065734                       W0097     NAR           HURIC                    008602304
+SUSAP KRDUK7CJAYRR K70    R     N36003270W079223272                       W0090     NAR           JAYRR                    008612403
+SUSAP KRDUK7CJEMMY K70    W     N35531008W078555812                       W0092     NAR           JEMMY                    008622201
+SUSAP KRDUK7CJODUS K70    W     N35481267W078465137                       W0093     NAR           JODUS                    008632304
+SUSAP KRDUK7CJOLTY K70    W     N35595912W078473324                       W0093     NAR           JOLTY                    008642201
+SUSAP KRDUK7CJURDI K70    W     N34410292W079521438                       W0085     NAR           JURDI                    008652304
+SUSAP KRDUK7CKAROO K70    W     N36090139W078165873                       W0096     NAR           KAROO                    008662102
+SUSAP KRDUK7CKASLE K70    W     N35542133W078491364                       W0093     NAR           KASLE                    008672304
+SUSAP KRDUK7CKENCH K70    W     N35495879W078412708                       W0094     NAR           KENCH                    008682605
+SUSAP KRDUK7CKPASS K60    W     N36385656W081495827                       W0076     NAR           KPASS                    008692605
+SUSAP KRDUK7CLEPEC K70    R     N35542243W078444539                       W0093     NAR           LEPEC                    008702201
+SUSAP KRDUK7CLEZZY K70    W     N35515169W078385386                       W0094     NAR           LEZZY                    008712304
+SUSAP KRDUK7CLWOOD K70    W     N36110650W079265004                       W0090     NAR           LWOOD                    008722605
+SUSAP KRDUK7CMALNR K70    W     N35233522W079270967                       W0089     NAR           MALNR                    008732605
+SUSAP KRDUK7CMARBY K70    C     N36034048W078341367                       W0095     NAR           MARBY                    008742605
+SUSAP KRDUK7CMSBOX K60    W     N36501090W077281941                       W0102     NAR           MSBOX                    008752201
+SUSAP KRDUK7CMUFLY K70    W     N36000342W078310864                       W0095     NAR           MUFLY                    008762403
+SUSAP KRDUK7CNOBVE K70    W     N36010175W078461582                       W0093     NAR           NOBVE                    008772201
+SUSAP KRDUK7CNOSIC K70    W     N35433351W078360329                       W0094     NAR           NOSIC                    008782304
+SUSAP KRDUK7CNYGEL K70    W     N35292263W079242928                       W0089     NAR           NYGEL                    008792403
+SUSAP KRDUK7COCHRE K70    W     N35513765W078393453                       W0094     NAR           OCHRE                    008802403
+SUSAP KRDUK7COPUSS K60    W     N36350370W079442571                       W0089     NAR           OPUSS                    008812605
+SUSAP KRDUK7CORENG K70    W     N35563880W078514083                       W0093     NAR           ORENG                    008822403
+SUSAP KRDUK7CORLAC K70    W     N35485178W078342082                       W0094     NAR           ORLAC                    008832201
+SUSAP KRDUK7COTTOS K70    W     N35390081W079071959                       W0091     NAR           OTTOS                    008842403
+SUSAP KRDUK7CPEAVY K70    W     N36212493W078364175                       W0095     NAR           PEAVY                    008852403
+SUSAP KRDUK7CPECIT K70    C     N35455142W078551554                       W0092     NAR           PECIT                    008862304
+SUSAP KRDUK7CPETTO K70    W     N33030802W081072247                       W0076     NAR           PETTO                    008872605
+SUSAP KRDUK7CPILOE K60    W     N37093270W077135844                       W0103     NAR           PILOE                    008882504
+SUSAP KRDUK7CPRSTN K70    C     N35593562W078391808                       W0094     NAR           PRSTN                    008892304
+SUSAP KRDUK7CPURME K70    C     N35480016W078523710                       W0093     NAR           PURME                    008902605
+SUSAP KRDUK7CPYRES K70    W     N33514385W081324096                       W0074     NAR           PYRES                    008912403
+SUSAP KRDUK7CRATTY K70    C     N35440079W078573153                       W0092     NAR           RATTY                    008922304
+SUSAP KRDUK7CRISSO K70    W     N35482658W078420022                       W0094     NAR           RISSO                    008932605
+SUSAP KRDUK7CROBLS K60    W     N36571864W080292674                       W0084     NAR           ROBLS                    008942201
+SUSAP KRDUK7CSCHOO K70    C     N35462429W078553530                       W0092     NAR           SCHOO                    008952304
+SUSAP KRDUK7CSHPRD K70    C     N35391556W080283636                       W0083     NAR           SHPRD                    008962403
+SUSAP KRDUK7CSINNO K70    W     N35503631W078271926                       W0095     NAR           SINNO                    008972304
+SUSAP KRDUK7CSTINT K70    W     N35472948W078443459                       W0093     NAR           STINT                    008982201
+SUSAP KRDUK7CSTRMY K70    W     N35550767W078191110                       W0096     NAR           STRMY                    008992304
+SUSAP KRDUK7CSULIE K70    W     N35494447W078325237                       W0094     NAR           SULIE                    009002201
+SUSAP KRDUK7CSWETP K70    W     N36123124W078063326                       W0097     NAR           SWETP                    009012102
+SUSAP KRDUK7CTAQLE K70    W     N36135235W078025328                       W0098     NAR           TAQLE                    009022304
+SUSAP KRDUK7CTIBIA K70    W     N35542233W078360169                       W0094     NAR           TIBIA                    009032201
+SUSAP KRDUK7CUNCUT K70    W     N35574374W078315256                       W0095     NAR           UNCUT                    009042403
+SUSAP KRDUK7CVEJAY K70    W     N35333506W078005048                       W0097     NAR           VEJAY                    009052304
+SUSAP KRDUK7CWARMS K70    W     N36062950W078351903                       W0095     NAR           WARMS                    009062605
+SUSAP KRDUK7CWEPAS K70    C     N35483156W078525864                       W0093     NAR           WEPAS                    009072605
+SUSAP KRDUK7CWISPY K70    W     N35375634W079103099                       W0091     NAR           WISPY                    009082605
+SUSAP KRDUK7CWOSBO K70    W     N35442991W078481384                       W0093     NAR           WOSBO                    009092403
+SUSAP KRDUK7CZESBI K70    W     N35524617W078373982                       W0094     NAR           ZESBI                    009102304
+SUSAP KRDUK7CZOSAP K70    W     N35520436W078571913                       W0092     NAR           ZOSAP                    009112304
+SUSAP KRDUK7DBEXGO55ALL   010AIMHIK7EA0E       IF                                 + 02500     18000                        009122407
+SUSAP KRDUK7DBEXGO55ALL   020BEXGOK7EA0EE      TF                                                                          009132112
+SUSAP KRDUK7DBEXGO56BOUSY 010BEXGOK7EA0E       IF                                             18000                        009142112
+SUSAP KRDUK7DBEXGO56BOUSY 020BOUSYK6EA0EE      TF                                                                          009152403
+SUSAP KRDUK7DHOOKZ55ALL   010FITONK7PC0E       IF                                 + 02500     18000                        009162112
+SUSAP KRDUK7DHOOKZ55ALL   020HOOKZK7PC0EE      TF                                                                          009172112
+SUSAP KRDUK7DHOOKZ56DAWTS 010HOOKZK7PC0E       IF                                             18000                        009182112
+SUSAP KRDUK7DHOOKZ56DAWTS 020DAWTSK7PC0EE      TF                                                                          009192112
+SUSAP KRDUK7DHURIC45ALL   010STRMYK7PC0E       IF                                 + 02500     18000                        009202102
+SUSAP KRDUK7DHURIC45ALL   020HURICK7PC0EE      TF                                                                          009212102
+SUSAP KRDUK7DHURIC46FEBEL 010HURICK7PC0E       IF                                             18000                        009222102
+SUSAP KRDUK7DHURIC46FEBEL 020FEBELK7EA0EE      TF                                                                          009232102
+SUSAP KRDUK7DLWOOD54RW05B 010FOCALK7PC0E       IF                                 + 02500     18000                        009242112
+SUSAP KRDUK7DLWOOD54RW05B 020EPOCHK7PC0E       TF                                                                          009252112
+SUSAP KRDUK7DLWOOD54RW05B 030LWOODK7PC0EE      TF                                                                          009262112
+SUSAP KRDUK7DLWOOD54RW23B 010FOCALK7PC0E       IF                                 + 02500     18000                        009272112
+SUSAP KRDUK7DLWOOD54RW23B 020EPOCHK7PC0E       TF                                                                          009282112
+SUSAP KRDUK7DLWOOD54RW23B 030LWOODK7PC0EE      TF                                                                          009292112
+SUSAP KRDUK7DLWOOD56DANCO 010LWOODK7PC0E       IF                                             18000                        009302112
+SUSAP KRDUK7DLWOOD56DANCO 020OPUSSK6PC0E       TF                                                                          009312112
+SUSAP KRDUK7DLWOOD56DANCO 030DANCOK6EA0EE      TF                                                                          009322112
+SUSAP KRDUK7DLWOOD56DBRAH 010LWOODK7PC0E       IF                                             18000                        009332112
+SUSAP KRDUK7DLWOOD56DBRAH 020DBRAHK6EA0EE      TF                                                                          009342302
+SUSAP KRDUK7DOXFRD55ALL   010PEAVYK7PC0E       IF                                 + 02500     18000                        009352112
+SUSAP KRDUK7DOXFRD55ALL   020OXFRDK7EA0EE      TF                                                                          009362112
+SUSAP KRDUK7DOXFRD56CARML 010OXFRDK7EA0E       IF                                             18000                        009372112
+SUSAP KRDUK7DOXFRD56CARML 020HARVYK6EA0E       TF                                                                          009382112
+SUSAP KRDUK7DOXFRD56CARML 030CARMLK6EA0EE      TF                                                                          009392112
+SUSAP KRDUK7DPACK9 1RW05B 010         0 E      VM                     0541                    18000                        009402102
+SUSAP KRDUK7DPACK9 1RW23B 010         0 E      VM                     2342                    18000                        009412102
+SUSAP KRDUK7DPACK9 3FAY   010RDU  K7D 0V       IF                                             18000                        009422102
+SUSAP KRDUK7DPACK9 3FAY   020EVIGYK7PC0E       TF                                                                          009432102
+SUSAP KRDUK7DPACK9 3FAY   030FAY  K7D 0VE      TF                                                                          009442102
+SUSAP KRDUK7DPACK9 3ROZBO 010RDU  K7D 0V       IF                                             18000                        009452102
+SUSAP KRDUK7DPACK9 3ROZBO 020ROZBOK7EA0EE      TF                                                                          009462102
+SUSAP KRDUK7DPACK9 3SHPRD 010RDU  K7D 0V       IF                                             18000                        009472102
+SUSAP KRDUK7DPACK9 3SHPRD 020LIB  K7D 0V       TF                                                                          009482102
+SUSAP KRDUK7DPACK9 3SHPRD 030SHPRDK7PC0EE      TF                                                                          009492102
+SUSAP KRDUK7DRDU1  2ALL   010RDU  K7D 0VE      IF                                             18000                        009502102
+SUSAP KRDUK7DRDU1  3FAY   010RDU  K7D 0V       IF                                             18000                        009512102
+SUSAP KRDUK7DRDU1  3FAY   020EVIGYK7PC0E       TF                                                                          009522102
+SUSAP KRDUK7DRDU1  3FAY   030FAY  K7D 0VE      TF                                                                          009532102
+SUSAP KRDUK7DRDU1  3GSO   010RDU  K7D 0V       IF                                             18000                        009542102
+SUSAP KRDUK7DRDU1  3GSO   020JAYRRK7PC0E       TF                                                                          009552102
+SUSAP KRDUK7DRDU1  3GSO   030GSO  K7D 0VE      TF                                                                          009562102
+SUSAP KRDUK7DRDU1  3ROZBO 010RDU  K7D 0V       IF                                             18000                        009572102
+SUSAP KRDUK7DRDU1  3ROZBO 020ROZBOK7EA0EE      TF                                                                          009582102
+SUSAP KRDUK7DROZBO55ALL   010EAGERK7PC0E       IF                                 + 02500     18000                        009592112
+SUSAP KRDUK7DROZBO55ALL   020ROZBOK7EA0EE      TF                                                                          009602112
+SUSAP KRDUK7DSHPRD44RW05B 010CATARK7PC0E       IF                                 + 02500     18000                        009612102
+SUSAP KRDUK7DSHPRD44RW05B 020WLFFFK7EA0E       TF                                                                          009622609
+SUSAP KRDUK7DSHPRD44RW05B 030SHPRDK7PC0EE      TF                                                                          009632102
+SUSAP KRDUK7DSHPRD44RW23B 010CATARK7PC0E       IF                                 + 02500     18000                        009642102
+SUSAP KRDUK7DSHPRD44RW23B 020WLFFFK7EA0E       TF                                                                          009652609
+SUSAP KRDUK7DSHPRD44RW23B 030SHPRDK7PC0EE      TF                                                                          009662102
+SUSAP KRDUK7EALDAN44FRIKY 010FRIKYK6PC0E       IF                                             18000                        009672401
+SUSAP KRDUK7EALDAN44FRIKY 020MCDONK6EA0EE      TF                                 - 17000                                  009682401
+SUSAP KRDUK7EALDAN44KPASS 010KPASSK6PC0E       IF                                             18000                        009692401
+SUSAP KRDUK7EALDAN44KPASS 020ROBLSK6PC0E       TF                                                                          009702401
+SUSAP KRDUK7EALDAN44KPASS 030TABERK6EA0E       TF                                                                          009712401
+SUSAP KRDUK7EALDAN44KPASS 040MCDONK6EA0EE      TF                                 - 17000                                  009722401
+SUSAP KRDUK7EALDAN44MELTN 010MELTNK6EA0E       IF                                             18000                        009732401
+SUSAP KRDUK7EALDAN44MELTN 020MCDONK6EA0EE      TF                                 - 17000                                  009742401
+SUSAP KRDUK7EALDAN45      010MCDONK6EA0E       IF                                 - 17000     18000                        009752401
+SUSAP KRDUK7EALDAN45      020FAVKOK7PC0E       TF                                 - 12000                                  009762401
+SUSAP KRDUK7EALDAN45      030ALDANK7EA0EE      TF                                 B 1200009000     250                     009772401
+SUSAP KRDUK7EALDAN46RW05B 010ALDANK7EA0E       IF                                 B 120000900018000250                     009782401
+SUSAP KRDUK7EALDAN46RW05B 020BILLAK7EA0E       TF                                 + 09000                                  009792401
+SUSAP KRDUK7EALDAN46RW05B 030BLNKRK7PC0E       TF                                 + 08000          220                     009802401
+SUSAP KRDUK7EALDAN46RW05B 040GABLRK7PC0E       TF                                 + 07000                                  009812401
+SUSAP KRDUK7EALDAN46RW05B 050HEAVEK7PC0EY      TF                                   06000          210                     009822401
+SUSAP KRDUK7EALDAN46RW05B 060HEAVEK7PC0EE      FM RDU K7      306100602345    D                                            009832401
+SUSAP KRDUK7EALDAN46RW23B 010ALDANK7EA0E       IF                                 B 120000900018000250                     009842401
+SUSAP KRDUK7EALDAN46RW23B 020GAZERK7PC0E       TF                                 - 09000                                  009852401
+SUSAP KRDUK7EALDAN46RW23B 030HARSHK7PC0E       TF                                 B 0900008000     210                     009862401
+SUSAP KRDUK7EALDAN46RW23B 040BUTTSK7PC0EY      TF                                   06000                                  009872401
+SUSAP KRDUK7EALDAN46RW23B 050BUTTSK7PC0EE      FM RDU K7      025101981432    D                                            009882401
+SUSAP KRDUK7EBLOGS34CHKLZ 010CHKLZK7PC0E       IF                                             18000                        009892102
+SUSAP KRDUK7EBLOGS34CHKLZ 020TILTZK7EA0E       TF                                                                          009902102
+SUSAP KRDUK7EBLOGS34CHKLZ 030VEJAYK7PC0E       TF                                                                          009912102
+SUSAP KRDUK7EBLOGS34CHKLZ 040BLOGSK7PC0EE      TF                                 B 1200011000     250                     009922102
+SUSAP KRDUK7EBLOGS34FEEBZ 010FEEBZK7PC0E       IF                                             18000                        009932102
+SUSAP KRDUK7EBLOGS34FEEBZ 020VEJAYK7PC0E       TF                                                                          009942102
+SUSAP KRDUK7EBLOGS34FEEBZ 030BLOGSK7PC0EE      TF                                 B 1200011000     250                     009952102
+SUSAP KRDUK7EBLOGS34GARIC 010GARICK7EA0E       IF                                             18000                        009962102
+SUSAP KRDUK7EBLOGS34GARIC 020CHKLZK7PC0E       TF                                                                          009972102
+SUSAP KRDUK7EBLOGS34GARIC 030TILTZK7EA0E       TF                                                                          009982102
+SUSAP KRDUK7EBLOGS34GARIC 040VEJAYK7PC0E       TF                                                                          009992102
+SUSAP KRDUK7EBLOGS34GARIC 050BLOGSK7PC0EE      TF                                 B 1200011000     250                     010002102
+SUSAP KRDUK7EBLOGS34TILTZ 010TILTZK7EA0E       IF                                             18000                        010012102
+SUSAP KRDUK7EBLOGS34TILTZ 020VEJAYK7PC0E       TF                                                                          010022102
+SUSAP KRDUK7EBLOGS34TILTZ 030BLOGSK7PC0EE      TF                                 B 1200011000     250                     010032102
+SUSAP KRDUK7EBLOGS35      010BLOGSK7PC0E       IF                                 B 120001100018000                        010042102
+SUSAP KRDUK7EBLOGS35      020CABEDK7PC0EE      TF                                 B 0900008000                             010052102
+SUSAP KRDUK7EBLOGS36RW05B 010CABEDK7PC0E       IF                                 B 090000800018000                        010062102
+SUSAP KRDUK7EBLOGS36RW05B 020ORLACK7PC0E       TF                                   08000          220                     010072102
+SUSAP KRDUK7EBLOGS36RW05B 030OCHREK7PC0E       TF                                 + 07000                                  010082102
+SUSAP KRDUK7EBLOGS36RW05B 040STINTK7PC0EY      TF                                   06000          210                     010092102
+SUSAP KRDUK7EBLOGS36RW05B 050STINTK7PC0EE      FM RDU K7      166900522336    D                                            010102102
+SUSAP KRDUK7EBLOGS36RW23B 010CABEDK7PC0E       IF                                 B 090000800018000                        010112102
+SUSAP KRDUK7EBLOGS36RW23B 020AGOLEK7PC0E       TF                                 + 08000                                  010122102
+SUSAP KRDUK7EBLOGS36RW23B 030SULIEK7PC0E       TF                                                                          010132102
+SUSAP KRDUK7EBLOGS36RW23B 040TIBIAK7PC0E       TF                                   06000          210                     010142102
+SUSAP KRDUK7EBLOGS36RW23B 050UNCUTK7PC0EY      TF                                                                          010152102
+SUSAP KRDUK7EBLOGS36RW23B 060UNCUTK7PC0EE      FM RDU K7      075301340542    D                                            010162102
+SUSAP KRDUK7EBRADE61ILM   010ILM  K7D 0V       IF                                             18000                        010171806
+SUSAP KRDUK7EBRADE61ILM   020TILTZK7EA0E       TF                                                                          010181806
+SUSAP KRDUK7EBRADE61ILM   030BRADEK7EA0EE      TF                                                                          010191806
+SUSAP KRDUK7EBRADE61ISO   010ISO  K7D 0V       IF                                             18000                        010201806
+SUSAP KRDUK7EBRADE61ISO   020TILTZK7EA0E       TF                                                                          010211806
+SUSAP KRDUK7EBRADE61ISO   030BRADEK7EA0EE      TF                                                                          010221806
+SUSAP KRDUK7EBRADE61TYI   010TYI  K7D 0V       IF                                             18000                        010231806
+SUSAP KRDUK7EBRADE61TYI   020BRADEK7EA0EE      TF                                                                          010241806
+SUSAP KRDUK7EBRADE62ALL   010BRADEK7EA0E       IF                                             18000                        010251806
+SUSAP KRDUK7EBRADE62ALL   020WENDIK7EA0E       TF                                                                          010261806
+SUSAP KRDUK7EBRADE62ALL   030RDU  K7D 0VE      TF                                                                          010271806
+SUSAP KRDUK7EBUZZY11CAE   010CAE  K7D 0V       IF                                             18000                        010282102
+SUSAP KRDUK7EBUZZY11CAE   020TENNIK7EA0E       TF                                                                          010292102
+SUSAP KRDUK7EBUZZY11CAE   030SDZ  K7D 0V       TF                                                                          010302102
+SUSAP KRDUK7EBUZZY11CAE   040BUZZYK7PC0EE      TF                                                                          010312102
+SUSAP KRDUK7EBUZZY12ALL   010BUZZYK7PC0E       IF                                             18000                        010322102
+SUSAP KRDUK7EBUZZY12ALL   020RDU  K7D 0VE      TF                                                                          010332102
+SUSAP KRDUK7EDMSTR24JURDI 010JURDIK7PC0E       IF                                   FL210     18000280                     010342403
+SUSAP KRDUK7EDMSTR24JURDI 020ETBUYK7PC0EE      TF                                                                          010352403
+SUSAP KRDUK7EDMSTR24PETTO 010PETTOK7PC0E       IF                                             18000                        010362403
+SUSAP KRDUK7EDMSTR24PETTO 020JURDIK7PC0E       TF                                   FL210          280                     010372403
+SUSAP KRDUK7EDMSTR24PETTO 030ETBUYK7PC0EE      TF                                                                          010382403
+SUSAP KRDUK7EDMSTR24PYRES 010PYRESK7PC0E       IF                                             18000                        010392403
+SUSAP KRDUK7EDMSTR24PYRES 020JURDIK7PC0E       TF                                   FL210          280                     010402403
+SUSAP KRDUK7EDMSTR24PYRES 030ETBUYK7PC0EE      TF                                                                          010412403
+SUSAP KRDUK7EDMSTR24REDFH 010REDFHK7EA0E       IF                                             18000                        010422403
+SUSAP KRDUK7EDMSTR24REDFH 020HOGILK7PC0E       TF                                                                          010432403
+SUSAP KRDUK7EDMSTR24REDFH 030ETBUYK7PC0EE      TF                                                                          010442403
+SUSAP KRDUK7EDMSTR25      010ETBUYK7PC0E       IF                                             18000                        010452403
+SUSAP KRDUK7EDMSTR25      020DMSTRK7PC0EE      TF                                                                          010462403
+SUSAP KRDUK7EDMSTR26RW05B 010DMSTRK7PC0E       IF                                             18000                        010472403
+SUSAP KRDUK7EDMSTR26RW05B 020MALNRK7PC0E       TF                                 + 11000          250                     010482403
+SUSAP KRDUK7EDMSTR26RW05B 030NYGELK7PC0E       TF                                 B 1000009000                             010492403
+SUSAP KRDUK7EDMSTR26RW05B 040OTTOSK7PC0EE      TF                                   06000          210                     010502403
+SUSAP KRDUK7EDMSTR26RW23L 010DMSTRK7PC0E       IF                                             18000                        010512403
+SUSAP KRDUK7EDMSTR26RW23L 020WISPYK7PC0E       TF                                 B 1200011000     280                     010522403
+SUSAP KRDUK7EDMSTR26RW23L 030CAKEYK7PC0E       TF                                   08000                                  010532403
+SUSAP KRDUK7EDMSTR26RW23L 040JODUSK7PC0E       TF                                 + 07000          220                     010542403
+SUSAP KRDUK7EDMSTR26RW23L 050CHIRMK7PC0E       TF                                                                          010552403
+SUSAP KRDUK7EDMSTR26RW23L 060KENCHK7PC0EY      TF                                   06000          210                     010562403
+SUSAP KRDUK7EDMSTR26RW23L 070KENCHK7PC0EE      FM RDU K7      126700510541    D                                            010572403
+SUSAP KRDUK7EDMSTR26RW23R 010DMSTRK7PC0E       IF                                             18000                        010582403
+SUSAP KRDUK7EDMSTR26RW23R 020WISPYK7PC0E       TF                                 B 1200011000     280                     010592403
+SUSAP KRDUK7EDMSTR26RW23R 030CAKEYK7PC0E       TF                                   08000                                  010602403
+SUSAP KRDUK7EDMSTR26RW23R 040FRETOK7PC0E       TF                                 + 07000          220                     010612403
+SUSAP KRDUK7EDMSTR26RW23R 050ORENGK7PC0E       TF                                                                          010622403
+SUSAP KRDUK7EDMSTR26RW23R 060GLEYSK7PC0EY      TF                                   06000          210                     010632403
+SUSAP KRDUK7EDMSTR26RW23R 070GLEYSK7PC0EE      FM RDU K7      346300620541    D                                            010642403
+SUSAP KRDUK7ETAQLE34BOGPE 010BOGPEK6PC0E       IF                                   FL240     18000                        010652601
+SUSAP KRDUK7ETAQLE34BOGPE 020CEBETK6PC0E       TF                                 B FL230FL220                             010662601
+SUSAP KRDUK7ETAQLE34BOGPE 030DOYASK6PC0E       TF                                 + 17000                                  010672601
+SUSAP KRDUK7ETAQLE34BOGPE 040TAQLEK7PC0EE      TF                                 B 1700010000                             010682601
+SUSAP KRDUK7ETAQLE34COUPN 010COUPNK6EA0E       IF                                   FL230     18000                        010692601
+SUSAP KRDUK7ETAQLE34COUPN 020GOLLIK6PC0E       TF                                 + FL200                                  010702601
+SUSAP KRDUK7ETAQLE34COUPN 030BEETNK7EA0E       TF                                 B FL20015000                             010712601
+SUSAP KRDUK7ETAQLE34COUPN 040DUFFIK7EA0E       TF                                                                          010722601
+SUSAP KRDUK7ETAQLE34COUPN 050TAQLEK7PC0EE      TF                                 B 1700010000                             010732601
+SUSAP KRDUK7ETAQLE34HOUKY 010HOUKYK6EA0E       IF                                 + FL220     18000                        010742601
+SUSAP KRDUK7ETAQLE34HOUKY 020PILOEK6PC0E       TF                                                                          010752601
+SUSAP KRDUK7ETAQLE34HOUKY 030AGUYAK6PC0E       TF                                                                          010762601
+SUSAP KRDUK7ETAQLE34HOUKY 040MSBOXK6PC0E       TF                                 + 13000                                  010772601
+SUSAP KRDUK7ETAQLE34HOUKY 050DEMVEK7PC0E       TF                                                                          010782601
+SUSAP KRDUK7ETAQLE34HOUKY 060TAQLEK7PC0EE      TF                                 B 1700010000                             010792601
+SUSAP KRDUK7ETAQLE34TRPOD 010TRPODK6EA0E       IF                                             18000                        010802601
+SUSAP KRDUK7ETAQLE34TRPOD 020JAMIEK6EA0E       TF                                                                          010812601
+SUSAP KRDUK7ETAQLE34TRPOD 030BOGPEK6PC0E       TF                                   FL240                                  010822601
+SUSAP KRDUK7ETAQLE34TRPOD 040CEBETK6PC0E       TF                                 B FL230FL220                             010832601
+SUSAP KRDUK7ETAQLE34TRPOD 050DOYASK6PC0E       TF                                 + 17000                                  010842601
+SUSAP KRDUK7ETAQLE34TRPOD 060TAQLEK7PC0EE      TF                                 B 1700010000                             010852601
+SUSAP KRDUK7ETAQLE34ZJAAY 010ZJAAYK6EA0E       IF                                             18000                        010862601
+SUSAP KRDUK7ETAQLE34ZJAAY 020JAMIEK6EA0E       TF                                                                          010872601
+SUSAP KRDUK7ETAQLE34ZJAAY 030BOGPEK6PC0E       TF                                   FL240                                  010882601
+SUSAP KRDUK7ETAQLE34ZJAAY 040CEBETK6PC0E       TF                                 B FL230FL220                             010892601
+SUSAP KRDUK7ETAQLE34ZJAAY 050DOYASK6PC0E       TF                                 + 17000                                  010902601
+SUSAP KRDUK7ETAQLE34ZJAAY 060TAQLEK7PC0EE      TF                                 B 1700010000                             010912601
+SUSAP KRDUK7ETAQLE35      010TAQLEK7PC0E       IF                                 B 170001000018000                        010922601
+SUSAP KRDUK7ETAQLE35      020SWETPK7PC0E       TF                                 + 09000                                  010932601
+SUSAP KRDUK7ETAQLE35      030KAROOK7PC0EE      TF                                 - 12000                                  010942601
+SUSAP KRDUK7ETAQLE36RW05B 010KAROOK7PC0E       IF                                 - 12000     18000                        010952601
+SUSAP KRDUK7ETAQLE36RW05B 020MUFLYK7PC0E       TF                                 + 09000          250                     010962601
+SUSAP KRDUK7ETAQLE36RW05B 030OCHREK7PC0E       TF                                 + 07000          220                     010972601
+SUSAP KRDUK7ETAQLE36RW05B 040STINTK7PC0EY      TF                                   06000          210                     010982601
+SUSAP KRDUK7ETAQLE36RW05B 050STINTK7PC0EE      FM RDU K7      166900522336    D                                            010992601
+SUSAP KRDUK7ETAQLE36RW23B 010KAROOK7PC0E       IF                                 - 12000     18000                        011002601
+SUSAP KRDUK7ETAQLE36RW23B 020ESELLK7PC0EY      TF                                   06000          210                     011012601
+SUSAP KRDUK7ETAQLE36RW23B 030ESELLK7PC0EE      FM RDU K7      057902302666    D                                            011022601
+SUSAP KRDUK7FH05LZ ACHWDR 010CHWDRK7PC0E  A    IF                                             18000210              A-FS   011032102
+SUSAP KRDUK7FH05LZ ACHWDR 020BOULEK7PC0E    010TF                                 + 04000                           A FS   011042102
+SUSAP KRDUK7FH05LZ ACHWDR 030SCHOOK7PC0E  B 010TF                                 + 03000                           A FS   011052102
+SUSAP KRDUK7FH05LZ ACHWDR 040WEPASK7PC0EE   010TF                                 + 02200                           A FS   011062102
+SUSAP KRDUK7FH05LZ AHEAVE 010HEAVEK7PC0E  B    IF                                   06000     18000210              A-FS   011072102
+SUSAP KRDUK7FH05LZ AHEAVE 020JEMMYK7PC0E    010TF                                 + 05100                           A FS   011082102
+SUSAP KRDUK7FH05LZ AHEAVE 030ZOSAPK7PC0E    010TF                                 + 04700                           A FS   011091310
+SUSAP KRDUK7FH05LZ AHEAVE 040WEPASK7PC0EE  L010RF       0025002341    05410079    + 02200                 CFVVL K7PCA FS   011102102
+SUSAP KRDUK7FH05LZ AOTTOS 010OTTOSK7PC0E  A    IF                                   06000     18000210              A-FS   011112102
+SUSAP KRDUK7FH05LZ AOTTOS 020CHWDRK7PC0E    010TF                                 + 05000                           A FS   011122102
+SUSAP KRDUK7FH05LZ AOTTOS 030BOULEK7PC0E    010TF                                 + 04000                           A FS   011132102
+SUSAP KRDUK7FH05LZ AOTTOS 040SCHOOK7PC0E  B 010TF                                 + 03000                           A FS   011142102
+SUSAP KRDUK7FH05LZ AOTTOS 050WEPASK7PC0EE   010TF                                 + 02200                           A FS   011152102
+SUSAP KRDUK7FH05LZ H      020WEPASK7PC1E  F    IF                                 + 02200     18000       RW05L K7PGA FS   011162102
+SUSAP KRDUK7FH05LZ H      030RW05LK7PG0GY M 031TF                                   00424             -300          A FS   011181305
+SUSAP KRDUK7FH05LZ H      040         0  M     CA                     0541        + 01000                           A FS   011192102
+SUSAP KRDUK7FH05LZ H      050DUHAMK7EA0EY   010DF                                 + 02200                           A FS   011202102
+SUSAP KRDUK7FH05LZ H      060DUHAMK7EA0EE  R   HM                     17290040    + 02200                           A FS   011212102
+SUSAP KRDUK7FH05RZ ABEICH 010BEICHK7PC0E  A    IF                                             18000210              A-FS   011222102
+SUSAP KRDUK7FH05RZ ABEICH 020RATTYK7PC0E    010TF                                 + 04000                           A FS   011232102
+SUSAP KRDUK7FH05RZ ABEICH 030PECITK7PC0E  B 010TF                                 + 03000                           A FS   011242102
+SUSAP KRDUK7FH05RZ ABEICH 040PURMEK7PC0EE   010TF                                 + 02200                           A FS   011252102
+SUSAP KRDUK7FH05RZ AOTTOS 010OTTOSK7PC0E  A    IF                                   06000     18000210              A-FS   011262102
+SUSAP KRDUK7FH05RZ AOTTOS 020BEICHK7PC0E    010TF                                 + 05000                           A FS   011272102
+SUSAP KRDUK7FH05RZ AOTTOS 030RATTYK7PC0E    010TF                                 + 04000                           A FS   011282102
+SUSAP KRDUK7FH05RZ AOTTOS 040PECITK7PC0E  B 010TF                                 + 03000                           A FS   011292102
+SUSAP KRDUK7FH05RZ AOTTOS 050PURMEK7PC0EE   010TF                                 + 02200                           A FS   011302102
+SUSAP KRDUK7FH05RZ ASTINT 010STINTK7PC0E  B    IF                                   06000     18000210              A-FS   011312102
+SUSAP KRDUK7FH05RZ ASTINT 020DEFERK7PC0E    010TF                                 + 05100                           A FS   011322102
+SUSAP KRDUK7FH05RZ ASTINT 030WOSBOK7PC0E    010TF                                 + 04700                           A FS   011331310
+SUSAP KRDUK7FH05RZ ASTINT 040CATTZK7PC0E   R010RF       0025002333    02460066    + 02600                 CFVVM K7PCA FS   011342102
+SUSAP KRDUK7FH05RZ ASTINT 050PURMEK7PC0EE  R010RF       0024500246    05410013    + 02200                 CFVLP K7PCA FS   011352102
+SUSAP KRDUK7FH05RZ H      020PURMEK7PC1E  F    IF                                 + 02200     18000       RW05R K7PGA FS   011362102
+SUSAP KRDUK7FH05RZ H      030RW05RK7PG0GY M 031TF                                   00454             -300          A FS   011382102
+SUSAP KRDUK7FH05RZ H      040         0  M     CA                     0541        + 01000                           A FS   011392102
+SUSAP KRDUK7FH05RZ H      050ZEBULK7EA0EY  R010DF                                 + 02600                           A FS   011402102
+SUSAP KRDUK7FH05RZ H      060ZEBULK7EA0EE  R   HM                     27110040    + 02600                           A FS   011412102
+SUSAP KRDUK7FH23LZ ABUTTS 010BUTTSK7PC0E  A    IF                                   06000     18000210              A-FS   011422102
+SUSAP KRDUK7FH23LZ ABUTTS 020WARMSK7PC0E    010TF                                 + 04000                           A FS   011432102
+SUSAP KRDUK7FH23LZ ABUTTS 030DINTSK7PC0E    010TF                                 + 04000                           A FS   011442102
+SUSAP KRDUK7FH23LZ ABUTTS 040DOCATK7PC0E  B 010TF                                 + 03000                           A FS   011452102
+SUSAP KRDUK7FH23LZ ABUTTS 050APUCUK7PC0EE   010TF                                 + 02200                           A FS   011462102
+SUSAP KRDUK7FH23LZ ADUWON 010DUWONK7PC0E  A    IF                                 + 05000     18000210              A-FS   011472102
+SUSAP KRDUK7FH23LZ ADUWON 020DINTSK7PC0E    010TF                                 + 04000                           A FS   011482102
+SUSAP KRDUK7FH23LZ ADUWON 030DOCATK7PC0E  B 010TF                                 + 03000                           A FS   011492102
+SUSAP KRDUK7FH23LZ ADUWON 040APUCUK7PC0EE   010TF                                 + 02200                           A FS   011502102
+SUSAP KRDUK7FH23LZ AESELL 010ESELLK7PC0E  A    IF                                   06000     18000210              A-FS   011512102
+SUSAP KRDUK7FH23LZ AESELL 020DUWONK7PC0E    010TF                                 + 05000                           A FS   011522102
+SUSAP KRDUK7FH23LZ AESELL 030DINTSK7PC0E    010TF                                 + 04000                           A FS   011532102
+SUSAP KRDUK7FH23LZ AESELL 040DOCATK7PC0E  B 010TF                                 + 03000                           A FS   011542102
+SUSAP KRDUK7FH23LZ AESELL 050APUCUK7PC0EE   010TF                                 + 02200                           A FS   011552102
+SUSAP KRDUK7FH23LZ AKENCH 010KENCHK7PC0E  B    IF                                   06000     18000210              A-FS   011562102
+SUSAP KRDUK7FH23LZ AKENCH 020LEZZYK7PC0E    010TF                                 + 05100                           A FS   011572102
+SUSAP KRDUK7FH23LZ AKENCH 030ZESBIK7PC0E    010TF                                 + 04700                           A FS   011581310
+SUSAP KRDUK7FH23LZ AKENCH 040APUCUK7PC0EE  L010RF       0026000569    23420083    + 02200                 CFVVN K7PCA FS   011592102
+SUSAP KRDUK7FH23LZ H      020APUCUK7PC1E  F    IF                                 + 02200     18000       RW23L K7PGA FS   011602102
+SUSAP KRDUK7FH23LZ H      030RW23LK7PG0GY M 031TF                                   00487             -300          A FS   011621806
+SUSAP KRDUK7FH23LZ H      040         0  M     CA                     2342        + 01100                           A FS   011632102
+SUSAP KRDUK7FH23LZ H      050ZEBULK7EA0EY  L010DF                                 + 02600                           A FS   011642102
+SUSAP KRDUK7FH23LZ H      060ZEBULK7EA0EE  R   HM                     27110040    + 02600                           A FS   011652102
+SUSAP KRDUK7FH23RZ ABUTTS 010BUTTSK7PC0E  A    IF                                   06000     18000210              A-FS   011662102
+SUSAP KRDUK7FH23RZ ABUTTS 020WARMSK7PC0E    010TF                                   04000                           A FS   011672102
+SUSAP KRDUK7FH23RZ ABUTTS 030DABKEK7PC0E    010TF                                 + 04000                           A FS   011682102
+SUSAP KRDUK7FH23RZ ABUTTS 040PRSTNK7PC0E  B 010TF                                 + 03000                           A FS   011692102
+SUSAP KRDUK7FH23RZ ABUTTS 050BODLYK7PC0EE   010TF                                 + 02200                           A FS   011702102
+SUSAP KRDUK7FH23RZ AESELL 010ESELLK7PC0E  A    IF                                   06000     18000210              A-FS   011712102
+SUSAP KRDUK7FH23RZ AESELL 020MARBYK7PC0E    010TF                                 + 05000                           A FS   011722102
+SUSAP KRDUK7FH23RZ AESELL 030DABKEK7PC0E    010TF                                 + 04000                           A FS   011732102
+SUSAP KRDUK7FH23RZ AESELL 040PRSTNK7PC0E  B 010TF                                 + 03000                           A FS   011742102
+SUSAP KRDUK7FH23RZ AESELL 050BODLYK7PC0EE   010TF                                 + 02200                           A FS   011752102
+SUSAP KRDUK7FH23RZ AGLEYS 010GLEYSK7PC0E  B    IF                                   06000     18000210              A-FS   011762102
+SUSAP KRDUK7FH23RZ AGLEYS 020JOLTYK7PC0E    010TF                                 + 05100                           A FS   011772102
+SUSAP KRDUK7FH23RZ AGLEYS 030NOBVEK7PC0E    010TF                                 + 04700          200              A-FS   011782102
+SUSAP KRDUK7FH23RZ AGLEYS 040BODLYK7PC0EE  R010RF       0025000541    23420079    + 02200                 CFVVP K7PCA FS   011792102
+SUSAP KRDUK7FH23RZ AMARBY 010MARBYK7PC0E  A    IF                                             18000210              A-FS   011802102
+SUSAP KRDUK7FH23RZ AMARBY 020DABKEK7PC0E    010TF                                 + 04000                           A FS   011812102
+SUSAP KRDUK7FH23RZ AMARBY 030PRSTNK7PC0E  B 010TF                                 + 03000                           A FS   011822102
+SUSAP KRDUK7FH23RZ AMARBY 040BODLYK7PC0EE   010TF                                 + 02200                           A FS   011832102
+SUSAP KRDUK7FH23RZ H      020BODLYK7PC1E  F    IF                                 + 02200     18000       RW23R K7PGA FS   011842102
+SUSAP KRDUK7FH23RZ H      030RW23RK7PG0GY M 031TF                                   00464             -300          A FS   011862102
+SUSAP KRDUK7FH23RZ H      040         0  M     CA                     2342        + 01000                           A FS   011872102
+SUSAP KRDUK7FH23RZ H      050DUHAMK7EA0EY  R010DF                                 + 02200                           A FS   011882102
+SUSAP KRDUK7FH23RZ H      060DUHAMK7EA0EE  R   HM                     17290040    + 02200                           A FS   011892102
+SUSAP KRDUK7FI05L  ACHWDR 010CHWDRK7PC0E  A    IF                                 + 05000     18000210              0-NS   011902102
+SUSAP KRDUK7FI05L  ACHWDR 020BOULEK7PC0E       TF                                 + 04000                           0 NS   011912102
+SUSAP KRDUK7FI05L  ACHWDR 030SCHOOK7PC0EE B    CF IGKKK7      2341010505410027PI  + 03000                           0 NS   011922102
+SUSAP KRDUK7FI05L  AOTTOS 010OTTOSK7PC0E  A    IF                                   06000     18000210              0-PS   011932102
+SUSAP KRDUK7FI05L  AOTTOS 020CHWDRK7PC0E    010TF                                 + 05000                           0 PS   011942102
+SUSAP KRDUK7FI05L  AOTTOS 030BOULEK7PC0E       TF                                 + 04000                           0 PS   011952102
+SUSAP KRDUK7FI05L  AOTTOS 040SCHOOK7PC0EE B    CF IGKKK7      2341010505410027PI  + 03000                           0 PS   011962210
+SUSAP KRDUK7FI05L  I      010SCHOOK7PC0E  I    IF IGKKK7      23410105        PI  J 030000220018000                 0 NS   011972102
+SUSAP KRDUK7FI05L  I      020WEPASK7PC0E  F    CF IGKKK7      2341007505400030PI  H 0220002200            RDU   K7D 0 NS   011982102
+SUSAP KRDUK7FI05L  I      030RW05LK7PG0GY M    CF IGKKK7      2341001905400056PI    00424             -300          0 NS   011992102
+SUSAP KRDUK7FI05L  I      040         0  M     CA                     0541        + 01000                           0 NS   012002102
+SUSAP KRDUK7FI05L  I      050         0    L   VIY                    3100                                          0 NS   012012102
+SUSAP KRDUK7FI05L  I      060DUHAMK7EA0EY      CF RDU K7      3559011035590090D   + 02200                           0 NS   012022102
+SUSAP KRDUK7FI05L  I      070DUHAMK7EA0EE  R   HM                     1759T010    + 02200                           0 NS   012032102
+SUSAP KRDUK7FI05R  ABEICH 010BEICHK7PC0E  A    IF                                 + 05000     18000210              0-NS   012042102
+SUSAP KRDUK7FI05R  ABEICH 020RATTYK7PC0E       TF                                 + 04000                           0 NS   012052102
+SUSAP KRDUK7FI05R  ABEICH 030PECITK7PC0EE B    CF IRDUK7      2341009905410026PI  + 03000                           0 NS   012062102
+SUSAP KRDUK7FI05R  AOTTOS 010OTTOSK7PC0E  A    IF                                   06000     18000210              0-PS   012072102
+SUSAP KRDUK7FI05R  AOTTOS 020BEICHK7PC0E    010TF                                 + 05000                           0 PS   012082102
+SUSAP KRDUK7FI05R  AOTTOS 030RATTYK7PC0E       TF                                 + 04000                           0 PS   012092102
+SUSAP KRDUK7FI05R  AOTTOS 040PECITK7PC0EE B    CF IRDUK7      2341009905410026PI  + 03000                           0 PS   012102210
+SUSAP KRDUK7FI05R  I      010PECITK7PC0E  I    IF IRDUK7      23410099        PI  J 030000220018000                 0 NS   012112102
+SUSAP KRDUK7FI05R  I      020PURMEK7PC0E  F    CF IRDUK7      2341006905400030PI  H 0220002200            RDU   K7D 0 NS   012122102
+SUSAP KRDUK7FI05R  I      030RW05RK7PG0GY M    CF IRDUK7      2341001405400055PI    00454             -300          0 NS   012132102
+SUSAP KRDUK7FI05R  I      040         0  M     CA                     0541        + 01000                           0 NS   012141806
+SUSAP KRDUK7FI05R  I      050         0        VI                     1300                                          0 NS   012152210
+SUSAP KRDUK7FI05R  I      060ZEBULK7EA0EY      CF RDU K7      0919019609200170D   + 02600                           0 NS   012162102
+SUSAP KRDUK7FI05R  I      070ZEBULK7EA0EE  R   HM                     2719T010    + 02600                           0 NS   012171806
+SUSAP KRDUK7FI23L  ABUTTS 010BUTTSK7PC0E  A    IF                                   06000     18000210              0-PS   012182102
+SUSAP KRDUK7FI23L  ABUTTS 020WARMSK7PC0E    010TF                                   04000                           0 PS   012192102
+SUSAP KRDUK7FI23L  ABUTTS 030DINTSK7PC0E    010TF                                 + 04000                           0 PS   012202102
+SUSAP KRDUK7FI23L  ABUTTS 040DOCATK7PC0EE B    CF ILEIK7      0542010023420024PI  + 03000                           0 PS   012212210
+SUSAP KRDUK7FI23L  ADUWON 010DUWONK7PC0E  A    IF                                 + 05000     18000210              0-NS   012222102
+SUSAP KRDUK7FI23L  ADUWON 020DINTSK7PC0E       TF                                 + 04000                           0 NS   012232102
+SUSAP KRDUK7FI23L  ADUWON 030DOCATK7PC0EE B    CF ILEIK7      0542010023420024PI  + 03000                           0 NS   012242102
+SUSAP KRDUK7FI23L  AESELL 010ESELLK7PC0E  A    IF                                   06000     18000210              0-PS   012252102
+SUSAP KRDUK7FI23L  AESELL 020DUWONK7PC0E    010TF                                 + 05000                           0 PS   012262102
+SUSAP KRDUK7FI23L  AESELL 030DINTSK7PC0E       TF                                 + 04000                           0 PS   012272102
+SUSAP KRDUK7FI23L  AESELL 040DOCATK7PC0EE B    CF ILEIK7      0542010023420024PI  + 03000                           0 PS   012282210
+SUSAP KRDUK7FI23L  I      010DOCATK7PC0E  I    IF ILEIK7      05410100        PI  J 030000220018000                 0 NS   012292102
+SUSAP KRDUK7FI23L  I      020APUCUK7PC0E  F    CF ILEIK7      0541006823400033PI  H 0220002200            RDU   K7D 0 NS   012302102
+SUSAP KRDUK7FI23L  I      030RW23LK7PG0GY M    CF ILEIK7      0541001423400054PI    00487             -300          0 NS   012312102
+SUSAP KRDUK7FI23L  I      040         0  M     CA                     2342        + 01100                           0 NS   012321806
+SUSAP KRDUK7FI23L  I      050         0    L   VIY                    0500                                          0 NS   012331302
+SUSAP KRDUK7FI23L  I      060ZEBULK7EA0EY      CF RDU K7      0919019609190180D   + 02600                           0 NS   012341806
+SUSAP KRDUK7FI23L  I      070ZEBULK7EA0EE  R   HM                     2719T010    + 02600                           0 NS   012351806
+SUSAP KRDUK7FI23R  ABUTTS 010BUTTSK7PC0E  A    IF                                   06000     18000210              0-PS   012362102
+SUSAP KRDUK7FI23R  ABUTTS 020WARMSK7PC0E    010TF                                   04000                           0 PS   012372102
+SUSAP KRDUK7FI23R  ABUTTS 030DABKEK7PC0E    010TF                                 + 04000                           0 PS   012382102
+SUSAP KRDUK7FI23R  ABUTTS 040PRSTNK7PC0EE B    CF IDMPK7      0542010323420027PI  + 03000                           0 PS   012392210
+SUSAP KRDUK7FI23R  AESELL 010ESELLK7PC0E  A    IF                                   06000     18000210              0-PS   012402102
+SUSAP KRDUK7FI23R  AESELL 020MARBYK7PC0E    010TF                                 + 05000                           0 PS   012412102
+SUSAP KRDUK7FI23R  AESELL 030DABKEK7PC0E       TF                                 + 04000                           0 PS   012422102
+SUSAP KRDUK7FI23R  AESELL 040PRSTNK7PC0EE B    CF IDMPK7      0542010323420027PI  + 03000                           0 PS   012432210
+SUSAP KRDUK7FI23R  AMARBY 010MARBYK7PC0E  A    IF                                 + 05000     18000210              0-NS   012442102
+SUSAP KRDUK7FI23R  AMARBY 020DABKEK7PC0E       TF                                 + 04000                           0 NS   012452102
+SUSAP KRDUK7FI23R  AMARBY 030PRSTNK7PC0EE B    CF IDMPK7      0542010323420027PI  + 03000                           0 NS   012462102
+SUSAP KRDUK7FI23R  I      010PRSTNK7PC0E  I    IF IDMPK7      05420103        PI  J 030000220018000                 0 NS   012472102
+SUSAP KRDUK7FI23R  I      020BODLYK7PC0E  F    CF IDMPK7      0542007323400030PI  H 0220002200            RDU   K7D 0 NS   012482102
+SUSAP KRDUK7FI23R  I      030RW23RK7PG0GY M    CF IDMPK7      0541001823400055PI    00464             -300          0 NS   012492102
+SUSAP KRDUK7FI23R  I      040         0  M     CA                     2342        + 01000                           0 NS   012501302
+SUSAP KRDUK7FI23R  I      050DUHAMK7EA0EY  R   CFYRDU K7      3559011035590080D   + 02200                           0 NS   012512102
+SUSAP KRDUK7FI23R  I      060DUHAMK7EA0EE  R   HM                     1718T010    + 02200                           0 NS   012522210
+SUSAP KRDUK7FL05L  ACHWDR 010CHWDRK7PC0E  A    IF                                 + 05000     18000210              0-NS   012532102
+SUSAP KRDUK7FL05L  ACHWDR 020BOULEK7PC0E       TF                                 + 04000                           0 NS   012542102
+SUSAP KRDUK7FL05L  ACHWDR 030SCHOOK7PC0EE B    CF IGKKK7      2341010505410027PI  + 03000                           0 NS   012552102
+SUSAP KRDUK7FL05L  AOTTOS 010OTTOSK7PC0E  A    IF                                   06000     18000210              0-PS   012562102
+SUSAP KRDUK7FL05L  AOTTOS 020CHWDRK7PC0E    010TF                                 + 05000                           0 PS   012572102
+SUSAP KRDUK7FL05L  AOTTOS 030BOULEK7PC0E       TF                                 + 04000                           0 PS   012582102
+SUSAP KRDUK7FL05L  AOTTOS 040SCHOOK7PC0EE B    CF IGKKK7      2341010505410027PI  + 03000                           0 PS   012592210
+SUSAP KRDUK7FL05L  L      010SCHOOK7PC0E  I    IF IGKKK7      23410105        PI  + 03000     18000                 0 NS   012602102
+SUSAP KRDUK7FL05L  L      020WEPASK7PC0E  F    CF IGKKK7      2341007505400030PI  + 02200                 RDU   K7D 0 NS   012612102
+SUSAP KRDUK7FL05L  L      030RW05LK7PG0GY M    CF IGKKK7      2341001905400056PI    00424             -300          0 NS   012622102
+SUSAP KRDUK7FL05L  L      040         0  M     CA                     0541        + 01000                           0 NS   012632102
+SUSAP KRDUK7FL05L  L      050         0    L   VIY                    3100                                          0 NS   012642102
+SUSAP KRDUK7FL05L  L      060DUHAMK7EA0EY      CF RDU K7      3559011035590090D   + 02200                           0 NS   012652102
+SUSAP KRDUK7FL05L  L      070DUHAMK7EA0EE  R   HM                     1759T010    + 02200                           0 NS   012662102
+SUSAP KRDUK7FL05R  ABEICH 010BEICHK7PC0E  A    IF                                 + 05000     18000210              0-NS   012672102
+SUSAP KRDUK7FL05R  ABEICH 020RATTYK7PC0E       TF                                 + 04000                           0 NS   012682102
+SUSAP KRDUK7FL05R  ABEICH 030PECITK7PC0EE B    CF IRDUK7      2341009905410026PI  + 03000                           0 NS   012692102
+SUSAP KRDUK7FL05R  AOTTOS 010OTTOSK7PC0E  A    IF                                   06000     18000210              0-PS   012702102
+SUSAP KRDUK7FL05R  AOTTOS 020BEICHK7PC0E    010TF                                 + 05000                           0 PS   012712102
+SUSAP KRDUK7FL05R  AOTTOS 030RATTYK7PC0E       TF                                 + 04000                           0 PS   012722102
+SUSAP KRDUK7FL05R  AOTTOS 040PECITK7PC0EE B    CF IRDUK7      2341009905410026PI  + 03000                           0 PS   012732210
+SUSAP KRDUK7FL05R  L      010PECITK7PC0E  I    IF IRDUK7      23410099        PI  + 03000     18000                 0 NS   012742102
+SUSAP KRDUK7FL05R  L      020PURMEK7PC0E  F    CF IRDUK7      2341006905400030PI  + 02200                 RDU   K7D 0 NS   012752102
+SUSAP KRDUK7FL05R  L      021AMORTK7PC0EYS     CF IRDUK7      2341002805400041PI  + 00900             -301          0 NS   012762102
+SUSAP KRDUK7FL05R  L      030RW05RK7PG0GY M    CF IRDUK7      2341001405400014PI    00454             -301          0 NS   012772102
+SUSAP KRDUK7FL05R  L      040         0  M     CA                     0541        + 01000                           0 NS   012782102
+SUSAP KRDUK7FL05R  L      050         0        VI                     1300                                          0 NS   012792210
+SUSAP KRDUK7FL05R  L      060ZEBULK7EA0EY      CF RDU K7      0919019609200170D   + 02600                           0 NS   012802102
+SUSAP KRDUK7FL05R  L      070ZEBULK7EA0EE  R   HM                     2719T010    + 02600                           0 NS   012812102
+SUSAP KRDUK7FL23L  ABUTTS 010BUTTSK7PC0E  A    IF                                   06000     18000210              0-PS   012822102
+SUSAP KRDUK7FL23L  ABUTTS 020WARMSK7PC0E    010TF                                   04000                           0 PS   012832102
+SUSAP KRDUK7FL23L  ABUTTS 030DINTSK7PC0E    010TF                                 + 04000                           0 PS   012842102
+SUSAP KRDUK7FL23L  ABUTTS 040DOCATK7PC0EE B    CF ILEIK7      0542010023420024PI  + 03000                           0 PS   012852210
+SUSAP KRDUK7FL23L  ADUWON 010DUWONK7PC0E  A    IF                                 + 05000     18000210              0-NS   012862102
+SUSAP KRDUK7FL23L  ADUWON 020DINTSK7PC0E       TF                                 + 04000                           0 NS   012872102
+SUSAP KRDUK7FL23L  ADUWON 030DOCATK7PC0EE B    CF ILEIK7      0542010023420024PI  + 03000                           0 NS   012882102
+SUSAP KRDUK7FL23L  AESELL 010ESELLK7PC0E  A    IF                                   06000     18000210              0-PS   012892102
+SUSAP KRDUK7FL23L  AESELL 020DUWONK7PC0E    010TF                                 + 05000                           0 PS   012902102
+SUSAP KRDUK7FL23L  AESELL 030DINTSK7PC0E       TF                                 + 04000                           0 PS   012912102
+SUSAP KRDUK7FL23L  AESELL 040DOCATK7PC0EE B    CF ILEIK7      0542010023420024PI  + 03000                           0 PS   012922210
+SUSAP KRDUK7FL23L  L      010DOCATK7PC0E  I    IF ILEIK7      05410100        PI  + 03000     18000                 0 DS   012932102
+SUSAP KRDUK7FL23L  L      020APUCUK7PC0E  F    CF ILEIK7      0541006823400033PI  + 02200                 RDU   K7D 0 DS   012942102
+SUSAP KRDUK7FL23L  L      021LEPECK7PC0E S     CF ILEIK7      0541003723400031PI  + 01200             -300          0 DS   012952102
+SUSAP KRDUK7FL23L  L      030BEGVEK7PC0EY M    CF ILEIK7      0541002423400013PI    00805             -300          0 DS   012962102
+SUSAP KRDUK7FL23L  L      040         0  M     CA                     2342        + 01100                           0 DS   012971811
+SUSAP KRDUK7FL23L  L      050         0    L   VIY                    0500                                          0 DS   012981811
+SUSAP KRDUK7FL23L  L      060ZEBULK7EA0EY      CF RDU K7      0919019609190180D   + 02600                           0 DS   012991811
+SUSAP KRDUK7FL23L  L      070ZEBULK7EA0EE  R   HM                     2719T010    + 02600                           0 DS   013001811
+SUSAP KRDUK7FL23R  ABUTTS 010BUTTSK7PC0E  A    IF                                   06000     18000210              0-PS   013012102
+SUSAP KRDUK7FL23R  ABUTTS 020WARMSK7PC0E    010TF                                   04000                           0 PS   013022102
+SUSAP KRDUK7FL23R  ABUTTS 030DABKEK7PC0E    010TF                                 + 04000                           0 PS   013032102
+SUSAP KRDUK7FL23R  ABUTTS 040PRSTNK7PC0EE B    CF IDMPK7      0542010323420027PI  + 03000                           0 PS   013042210
+SUSAP KRDUK7FL23R  AESELL 010ESELLK7PC0E  A    IF                                   06000     18000210              0-PS   013052102
+SUSAP KRDUK7FL23R  AESELL 020MARBYK7PC0E    010TF                                 + 05000                           0 PS   013062102
+SUSAP KRDUK7FL23R  AESELL 030DABKEK7PC0E       TF                                 + 04000                           0 PS   013072102
+SUSAP KRDUK7FL23R  AESELL 040PRSTNK7PC0EE B    CF IDMPK7      0542010323420027PI  + 03000                           0 PS   013082210
+SUSAP KRDUK7FL23R  AMARBY 010MARBYK7PC0E  A    IF                                 + 05000     18000210              0-NS   013092102
+SUSAP KRDUK7FL23R  AMARBY 020DABKEK7PC0E       TF                                 + 04000                           0 NS   013102102
+SUSAP KRDUK7FL23R  AMARBY 030PRSTNK7PC0EE B    CF IDMPK7      0542010323420027PI  + 03000                           0 NS   013112102
+SUSAP KRDUK7FL23R  L      010PRSTNK7PC0E  I    IF IDMPK7      05420103        PI  + 03000     18000                 0 NS   013122102
+SUSAP KRDUK7FL23R  L      020BODLYK7PC0E  F    CF IDMPK7      0542007323400030PI  + 02200                 RDU   K7D 0 NS   013132102
+SUSAP KRDUK7FL23R  L      030RW23RK7PG0GY M    CF IDMPK7      0541001823400055PI    00464             -301          0 NS   013142102
+SUSAP KRDUK7FL23R  L      040         0  M     CA                     2342        + 01000                           0 NS   013151302
+SUSAP KRDUK7FL23R  L      050DUHAMK7EA0EY  R   CFYRDU K7      3559011035590080D   + 02200                           0 NS   013162102
+SUSAP KRDUK7FL23R  L      060DUHAMK7EA0EE  R   HM                     1718T010    + 02200                           0 NS   013172210
+SUSAP KRDUK7FR05LY ACHWDR 010CHWDRK7PC0E  A    IF                                             18000210              A-JS   013182606
+SUSAP KRDUK7FR05LY ACHWDR 020BOULEK7PC0E    010TF                                 + 04000                           A JS   013192102
+SUSAP KRDUK7FR05LY ACHWDR 030SCHOOK7PC0EE B 010TF                                 + 03000                           A JS   013202102
+SUSAP KRDUK7FR05LY AOTTOS 010OTTOSK7PC0E  A    IF                                   06000     18000210              A-JS   013212102
+SUSAP KRDUK7FR05LY AOTTOS 020CHWDRK7PC0E    010TF                                 + 05000                           A JS   013222102
+SUSAP KRDUK7FR05LY AOTTOS 030BOULEK7PC0E    010TF                                 + 04000                           A-JS   013232606
+SUSAP KRDUK7FR05LY AOTTOS 040SCHOOK7PC0EE B 010TF                                 + 03000                           A JS   013242102
+SUSAP KRDUK7FR05LY R      010SCHOOK7PC0E  I    IF                                 + 03000     18000                 A JS   013252102
+SUSAP KRDUK7FR05LY R      020WEPASK7PC1E  F 010TF                                 + 02200                 RW05L K7PGA JS   013262102
+SUSAP KRDUK7FR05LY R      030RW05LK7PG0GY M 031TF                                   00424             -300          A JS   013282102
+SUSAP KRDUK7FR05LY R      040         0  M     CA                     0541        + 01000                           A JS   013292102
+SUSAP KRDUK7FR05LY R      050DUHAMK7EA0EY  L010DF                                 + 02200                           A JS   013302102
+SUSAP KRDUK7FR05LY R      060DUHAMK7EA0EE  R   HM                     17290040    + 02200                           A JS   013312102
+SUSAP KRDUK7FR05RY ABEICH 010BEICHK7PC0E  A    IF                                 + 05000     18000210              A-JS   013322102
+SUSAP KRDUK7FR05RY ABEICH 020RATTYK7PC0E    010TF                                 + 04000                           A JS   013332102
+SUSAP KRDUK7FR05RY ABEICH 030PECITK7PC0EE B 010TF                                 + 03000                           A JS   013342102
+SUSAP KRDUK7FR05RY AOTTOS 010OTTOSK7PC0E  A    IF                                   06000     18000210              A-JS   013352102
+SUSAP KRDUK7FR05RY AOTTOS 020BEICHK7PC0E    010TF                                 + 05000                           A JS   013362102
+SUSAP KRDUK7FR05RY AOTTOS 030RATTYK7PC0E    010TF                                 + 04000                           A JS   013372102
+SUSAP KRDUK7FR05RY AOTTOS 040PECITK7PC0EE B 010TF                                 + 03000                           A JS   013382102
+SUSAP KRDUK7FR05RY R      010PECITK7PC0E  I    IF                                 + 03000     18000                 A JS   013392102
+SUSAP KRDUK7FR05RY R      020PURMEK7PC1E  F 010TF                                 + 02200                 RW05R K7PGA JS   013402102
+SUSAP KRDUK7FR05RY R      021AMORTK7PC0E S  031TF                                 V 0090000903        -300          A JS   013422102
+SUSAP KRDUK7FR05RY R      030RW05RK7PG0GY M 031TF                                   00454             -300          A JS   013432102
+SUSAP KRDUK7FR05RY R      040         0  M     CA                     0541        + 01000                           A JS   013442102
+SUSAP KRDUK7FR05RY R      050ZEBULK7EA0EY  R010DF                                 + 02600                           A JS   013452102
+SUSAP KRDUK7FR05RY R      060ZEBULK7EA0EE  R   HM                     27110040    + 02600                           A JS   013462102
+SUSAP KRDUK7FR23LY ABUTTS 010BUTTSK7PC0E  A    IF                                   06000     18000210              A-JS   013472102
+SUSAP KRDUK7FR23LY ABUTTS 020WARMSK7PC0E    010TF                                   04000                           A JS   013482102
+SUSAP KRDUK7FR23LY ABUTTS 030DINTSK7PC0E    010TF                                 + 04000                           A JS   013492102
+SUSAP KRDUK7FR23LY ABUTTS 040DOCATK7PC0EE B 010TF                                 + 03000                           A JS   013502102
+SUSAP KRDUK7FR23LY ADUWON 010DUWONK7PC0E  A    IF                                             18000210              A-JS   013512102
+SUSAP KRDUK7FR23LY ADUWON 020DINTSK7PC0E    010TF                                 + 04000                           A JS   013522102
+SUSAP KRDUK7FR23LY ADUWON 030DOCATK7PC0EE B 010TF                                 + 03000                           A JS   013532102
+SUSAP KRDUK7FR23LY AESELL 010ESELLK7PC0E  A    IF                                   06000     18000210              A-JS   013542102
+SUSAP KRDUK7FR23LY AESELL 020DUWONK7PC0E    010TF                                 + 05000                           A JS   013552102
+SUSAP KRDUK7FR23LY AESELL 030DINTSK7PC0E    010TF                                 + 04000                           A JS   013562102
+SUSAP KRDUK7FR23LY AESELL 040DOCATK7PC0EE B 010TF                                 + 03000                           A JS   013572102
+SUSAP KRDUK7FR23LY R      010DOCATK7PC0E  I    IF                                 + 03000     18000                 A JS   013582102
+SUSAP KRDUK7FR23LY R      020APUCUK7PC1E  F 010TF                                 + 02200                 RW23L K7PGA JS   013592102
+SUSAP KRDUK7FR23LY R      021LEPECK7PC0E S  031TF                                 V 0120001219        -300          A JS   013612102
+SUSAP KRDUK7FR23LY R      030RW23LK7PG0GY M 031TF                                   00487             -300          A JS   013622102
+SUSAP KRDUK7FR23LY R      040         0  M     CA                     2342        + 01100                           A JS   013632102
+SUSAP KRDUK7FR23LY R      050ZEBULK7EA0EY  L010DF                                 + 02600                           A JS   013642102
+SUSAP KRDUK7FR23LY R      060ZEBULK7EA0EE  R   HM                     27110040    + 02600                           A JS   013652102
+SUSAP KRDUK7FR23RY ABUTTS 010BUTTSK7PC0E  A    IF                                   06000     18000210              A-JS   013662102
+SUSAP KRDUK7FR23RY ABUTTS 020WARMSK7PC0E    010TF                                   04000                           A JS   013672102
+SUSAP KRDUK7FR23RY ABUTTS 030DABKEK7PC0E    010TF                                 + 04000                           A JS   013682102
+SUSAP KRDUK7FR23RY ABUTTS 040PRSTNK7PC0EE B 010TF                                 + 03000                           A JS   013692102
+SUSAP KRDUK7FR23RY AESELL 010ESELLK7PC0E  A    IF                                   06000     18000210              A-JS   013702102
+SUSAP KRDUK7FR23RY AESELL 020MARBYK7PC0E    010TF                                 + 05000                           A JS   013712102
+SUSAP KRDUK7FR23RY AESELL 030DABKEK7PC0E    010TF                                 + 04000                           A JS   013722102
+SUSAP KRDUK7FR23RY AESELL 040PRSTNK7PC0EE B 010TF                                 + 03000                           A JS   013732102
+SUSAP KRDUK7FR23RY AMARBY 010MARBYK7PC0E  A    IF                                 + 05000     18000210              A-JS   013742102
+SUSAP KRDUK7FR23RY AMARBY 020DABKEK7PC0E    010TF                                 + 04000                           A JS   013752102
+SUSAP KRDUK7FR23RY AMARBY 030PRSTNK7PC0EE B 010TF                                 + 03000                           A JS   013762102
+SUSAP KRDUK7FR23RY R      010PRSTNK7PC0E  I    IF                                 + 03000     18000                 A JS   013772102
+SUSAP KRDUK7FR23RY R      020BODLYK7PC1E  F 010TF                                 + 02200                 RW23R K7PGA JS   013782102
+SUSAP KRDUK7FR23RY R      030RW23RK7PG0GY M 031TF                                   00464             -300          A JS   013802102
+SUSAP KRDUK7FR23RY R      040         0  M     CA                     2342        + 01000                           A JS   013812102
+SUSAP KRDUK7FR23RY R      050DUHAMK7EA0EY  R010DF                                 + 02200                           A JS   013822102
+SUSAP KRDUK7FR23RY R      060DUHAMK7EA0EE  R   HM                     17290040    + 02200                           A JS   013832102
+SUSAP KRDUK7FR32   ACONCA 010CONCAK7PC0E  A    IF                                             18000                 B JS   013842606
+SUSAP KRDUK7FR32   ACONCA 020NOSICK7PC0EE B 010TF                                 + 03400                           B JS   013852606
+SUSAP KRDUK7FR32   ANOSIC 010NOSICK7PC0EE AR   HF                     32420040    + 03400     18000                 B JS   013862606
+SUSAP KRDUK7FR32   ASINNO 010SINNOK7PC0E  A    IF                                             18000                 B JS   013872606
+SUSAP KRDUK7FR32   ASINNO 020NOSICK7PC0EE B 010TF                                 + 03400                           B JS   013882606
+SUSAP KRDUK7FR32   R      010NOSICK7PC0E  I    IF                                 + 03400     18000                 B JS   013892606
+SUSAP KRDUK7FR32   R      020RISSOK7PC1E  F 010TF                                 + 02400                           B JS   013902606
+SUSAP KRDUK7FR32   R      030RW32 K7PG0GY M 031TF                                   00470             -350          B JS   013922606
+SUSAP KRDUK7FR32   R      040         0  M     CA                     3242        + 00820                           B JS   013932606
+SUSAP KRDUK7FR32   R      050KASLEK7PC0E    010DF                                                                   B JS   013942606
+SUSAP KRDUK7FR32   R      060DUHAMK7EA0EY   010TF                                 + 02200                           B JS   013952606
+SUSAP KRDUK7FR32   R      070DUHAMK7EA0EE  R   HM                     17290040    + 02200                           B JS   013962606
+SUSAP KRDUK7GRW05L   0100000540 N35522802W078480707         +0079800367000057150IIGKK1                                     013971705
+SUSAP KRDUK7GRW05R   0075000540 N35515267W078475042         +0089100398000056150IIRDU2                                     013981806
+SUSAP KRDUK7GRW14    0035701440 N35523011W078465764         +0099600432000050100D                                          013991707
+SUSAP KRDUK7GRW23L   0075002340 N35524498W078464582         +0099200431000056150IILEI1                                     014001705
+SUSAP KRDUK7GRW23R   0100002340 N35533777W078464092         +0092500409000055150IIDMP3                                     014011806
+SUSAP KRDUK7GRW32    0035703240 N35520508W078462705         +0097300425000045100R                                          014021707
+SUSAD        CAE   K7011470VTHW N33512610W081031405    N33512610W081031405W0020004042     NARCOLUMBIA                      250782609
+SUSAD        FAY   K7011485VDLW N34590798W078523023    N34590798W078523023W0040001871     NARFAYETTEVILLE                  252672203
+SUSAD        GSO   K7011620VTHW N36024450W079583494    N36024450W079583494W0030009082     NARGREENSBORO                    253572609
+SUSAD        ILM   K7011700VTHW N34210593W077522777    N34210593W077522777W0070000292     NARWILMINGTON                    254462609
+SUSAD        ISO   K7011750VTLW N35221541W077332994    N35221541W077332994W0050000701     NARKINSTON                       254602609
+SUSAD        LIB   K7011300VTLW N35484184W079364533    N35484184W079364533W0030008281     NARLIBERTY                       255092609
+SUSAD        RDU   K7011720VTHW N35522108W078470003    N35522108W078470003W0090004292     NARRALEIGH/DURHAM                257831806
+SUSAD        SDZ   K7011180VTLW N35125573W079351657    N35125573W079351657W0030005881     NARSANDHILLS                     258302004
+SUSAD        TYI   K7011780VTL  N35583621W077421343    N35583621W077421343W0050000731     NARTAR RIVER                     259382006
+SUSAEAENRT   AIMHI K70    W   L N36162640W078244591                       W0096     NAR           AIMHI                    274882407
+SUSAEAENRT   ALDAN K70    C   L N36235256W078560286                       W0093     NAR           ALDAN                    275912304
+SUSAEAENRT   BEETN K70    W     N36291889W077294603                       W0101     NAR           BEETN                    287662510
+SUSAEAENRT   BEXGO K70    W   L N36300010W078120771                       W0097     NAR           BEXGO                    289272409
+SUSAEAENRT   BILLA K70    C   L N36143635W078532244                       W0093     NAR           BILLA                    290502304
+SUSAEAENRT   BOUSY K60    W   L N36490441W077540508                       W0099     NAR           BOUSY                    294392407
+SUSAEAENRT   BRADE K70    C   L N35385857W078135959                       W0096     NAR           BRADE                    294942304
+SUSAEAENRT   CARML K60    C   L N37214254W077580841                       W0100     NAR           CARML                    302582201
+SUSAEAENRT   COUPN K60    W   L N36425083W077004404                       W0104     NAR           COUPN                    320692407
+SUSAEAENRT   DANCO K60    W   B N37051575W080424645                       W0083     NAR           DANCO                    326202304
+SUSAEAENRT   DBRAH K60    W   L N37203414W080041075                       W0088     NAR           DBRAH                    327442605
+SUSAEAENRT   DUFFI K70    C   L N36205787W077472922                       W0099     NAR           DUFFI                    335972012
+SUSAEAENRT   DUHAM K70    C   L N36030596W078500425                       W0093     NAR           DUHAM                    336012304
+SUSAEAENRT   FEBEL K70    C   L N35573155W077535223                       W0098     NAR           FEBEL                    348992102
+SUSAEAENRT   GARIC K70    W   B N33523484W077585366                       W0095     NAR           GARIC                    359692304
+SUSAEAENRT   HARVY K60    C   L N36444620W078281898                       W0096     NAR           HARVY                    371682201
+SUSAEAENRT   HOUKY K60    W   B N37195598W077075763                       W0104     NAR           HOUKY                    382252302
+SUSAEAENRT   JAMIE K60    W   B N37362058W075574881                       W0111     NAR           JAMIE                    393582508
+SUSAEAENRT   MCDON K60    W   L N36402956W079005203                       W0093     NAR           MCDON                    441962304
+SUSAEAENRT   MELTN K60    W     N37120922W078344433                       W0096     NAR           MELTN                    443172102
+SUSAEAENRT   OXFRD K70    C   L N36251302W078352030                       W0095     NAR           OXFRD                    465712304
+SUSAEAENRT   REDFH K70    W   H N34223635W079370834                       W0087     NAR           REDFH                    481482605
+SUSAEAENRT   ROZBO K70    C   L N34572378W078373722                       W0093     NAR           ROZBO                    487162403
+SUSAEAENRT   TABER K60    C   L N37025504W080025566                       W0087     NAR           TABER                    505712304
+SUSAEAENRT   TENNI K70    C     N34465380W080034868                       W0084     NAR           TENNI                    508992304
+SUSAEAENRT   TILTZ K70    C   L N35271632W077453353                       W0098     NAR           TILTZ                    510642201
+SUSAEAENRT   TRPOD K60    W   B N38202033W075320185                       W0114     NAR           TRPOD                    514112405
+SUSAEAENRT   WENDI K70    C   L N35431157W078242027                       W0095     NAR           WENDI                    535222304
+SUSAEAENRT   WLFFF K70    W     N35490342W079320551                       W0089     NAR           WLFFF                    540052609
+SUSAEAENRT   ZEBUL K70    C   L N35544433W078230047                       W0096     NAR           ZEBUL                    551472605
+SUSAEAENRT   ZJAAY K60    W   B N38030995W075263427                       W0114     NAR           ZJAAY                    555012405
