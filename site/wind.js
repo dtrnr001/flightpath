@@ -13,6 +13,11 @@ export function pickFlow(flows, from, speed) {
 const NAMES = ['north', 'northeast', 'east', 'southeast', 'south', 'southwest', 'west', 'northwest'];
 export const compass = deg => NAMES[Math.round(deg / 45) % 8];
 
+/** The newest usable wind in a list of observations. Some reports arrive with the wind left blank. */
+export function latestWind(json) {
+  return (json?.features ?? []).map(readObservation).filter(Boolean).sort((a, b) => b.time - a.time)[0] ?? null;
+}
+
 /** Reads a National Weather Service observation. Returns null when it has no usable wind. */
 export function readObservation(json) {
   const o = json?.properties, s = o?.windSpeed;

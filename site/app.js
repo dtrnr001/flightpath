@@ -1,4 +1,4 @@
-import { compass, pickFlow, readObservation } from './wind.js';
+import { compass, latestWind, pickFlow } from './wind.js';
 const $ = id => document.getElementById(id);
 const D = globalThis.deck;
 const FT = 0.3048;
@@ -185,9 +185,9 @@ const byHand = (from, speed) => { manual = true; setWind(from, speed, 'Wind set 
 async function currentWind(asked) {
   if (asked) { manual = false; $('source').textContent = 'Checking the airport weather station…'; }
   try {
-    const w = readObservation(await get(`https://api.weather.gov/stations/${data.airport.icao}/observations/latest`));
+    const w = latestWind(await get(`https://api.weather.gov/stations/${data.airport.icao}/observations?limit=12`));
     if (manual) return;                                       // the dial was moved while this loaded
-    if (!w) throw new Error('no wind in the report');
+    if (!w) throw new Error('no wind in recent reports');
     const at = w.time.toLocaleString([], { weekday: 'short', hour: 'numeric', minute: '2-digit' });
     const old = Date.now() - w.time > 2 * 3600e3 ? ', which is out of date' : '';
     if (w.from == null) setWind(state.from, Math.min(w.speed, 4), `Light and variable at ${at}${old}. The dial direction is not measured.`);
